@@ -82,10 +82,36 @@ def validate_plan(plan: PlanConfig) -> None:
         unknown = set(rule.when) - SUPPORTED_FIELDS
         if unknown:
             errors.append(f"regra '{rule.rule_id}' usa campos não suportados: {sorted(unknown)}")
+        for field_name, cond in rule.when.items():
+            errors.extend(_range_errors(rule.rule_id, field_name, cond))
     if plan.balance.metric not in {"potential", "accounts"}:
         errors.append(f"balance.metric inválido: '{plan.balance.metric}'")
     if errors:
         raise PlanValidationError("; ".join(errors))
+
+
+def _range_errors(rule_id: str, field_name: str, cond: Any) -> list[str]:
+    """Faixa {min, max}: só essas chaves, valores numéricos e min < max.
+
+    Sem esta checagem, um erro de digitação como ``{mni: 10}`` virava uma faixa vazia
+    e a regra passava a casar com qualquer conta.
+    """
+    if not isinstance(cond, dict):
+        return []
+    where = f"regra '{rule_id}', campo '{field_name}'"
+    errors = []
+    extra = set(cond) - {"min", "max"}
+    if extra:
+        errors.append(f"{where}: faixa aceita só 'min' e 'max', recebeu {sorted(map(str, extra))}")
+    if not ({"min", "max"} & set(cond)):
+        errors.append(f"{where}: faixa sem 'min' nem 'max'")
+    bounds = {k: cond[k] for k in ("min", "max") if cond.get(k) is not None}
+    bad = [k for k, v in bounds.items() if isinstance(v, bool) or not isinstance(v, (int, float))]
+    if bad:
+        errors.append(f"{where}: {', '.join(bad)} deve ser numérico")
+    elif len(bounds) == 2 and bounds["min"] >= bounds["max"]:
+        errors.append(f"{where}: min ({bounds['min']}) deve ser menor que max ({bounds['max']})")
+    return errors
 
 
 def condition_matches(value: Any, condition: Any) -> bool:

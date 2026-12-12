@@ -45,6 +45,26 @@ def test_validation_catches_bad_references(raw_plan):
     assert "NAO-EXISTE" in msg and "FANTASMA" in msg and "cor" in msg
 
 
+@pytest.mark.parametrize("cond, trecho", [
+    ({"mni": 10}, "mni"),            # erro de digitação: antes casava com qualquer conta
+    ({}, "sem 'min' nem 'max'"),
+    ({"min": "mil"}, "numérico"),
+    ({"min": 500, "max": 100}, "menor que max"),
+])
+def test_validation_catches_bad_ranges(raw_plan, cond, trecho):
+    bad = copy.deepcopy(raw_plan)
+    bad["rules"][0]["when"] = {"employees": cond}
+    with pytest.raises(PlanValidationError) as exc:
+        parse_plan(bad)
+    assert trecho in str(exc.value)
+
+
+def test_valid_ranges_are_accepted(raw_plan):
+    ok = copy.deepcopy(raw_plan)
+    ok["rules"][0]["when"] = {"employees": {"min": 100, "max": 500}, "annual_revenue": {"max": 1e6}}
+    parse_plan(ok)
+
+
 def test_missing_required_field(raw_plan):
     del raw_plan["fallback"]
     with pytest.raises(PlanValidationError):
