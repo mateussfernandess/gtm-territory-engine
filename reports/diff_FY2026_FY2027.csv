@@ -1,0 +1,279 @@
+account_id,name,reason,detail,old_owner,new_owner,old_territory,new_territory,potential
+ACC-00001,Alves e Filhos (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,464564.0
+ACC-00003,Carvalho Sousa S/A (ficticia),removed_account,não consta na base do novo plano,DELTA,,MM-SE,,598493.0
+ACC-00013,Teixeira Fernandes S/A (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,758652.0
+ACC-00015,Ferreira (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,66306.0
+ACC-00016,Aparecida (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1057183.0
+ACC-00018,Pires (ficticia),account_profile_changed,"segment: MidMarket -> Enterprise; employees: 667 -> 1,735; annual_revenue: 201,637,103 -> 524,748,124",FOXTROT,INDIA,MM-OUTRAS,ENT-ESTRATEGICO,9776196.0
+ACC-00024,Castro (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,28426.0
+ACC-00027,Pereira e Filhos (ficticia),rep_departed,BRAVO não está no novo plano,BRAVO,ALFA,ENT-SE-S,ENT-SE-S,3595870.0
+ACC-00028,Nascimento Siqueira S.A. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,20567.0
+ACC-00029,Martins Garcia Ltda. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,63436.0
+ACC-00030,Rodrigues Duarte S/A (ficticia),account_profile_changed,"segment: MidMarket -> SMB; employees: 110 -> 56; annual_revenue: 25,691,990 -> 13,125,582",FOXTROT,LIMA,MM-OUTRAS,SMB-NACIONAL,226830.0
+ACC-00031,Andrade Dias - ME (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,154218.0
+ACC-00032,Azevedo (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,1485745.0
+ACC-00033,Nunes Silva Ltda. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,21063.0
+ACC-00035,Casa Grande (ficticia),account_profile_changed,"segment: MidMarket -> SMB; employees: 150 -> 89; annual_revenue: 25,072,437 -> 14,968,635",DELTA,LIMA,MM-SE,SMB-NACIONAL,135315.0
+ACC-00037,Souza Novais - EI (ficticia),account_profile_changed,"segment: MidMarket -> Enterprise; employees: 427 -> 1,073; annual_revenue: 138,209,531 -> 347,361,570",FOXTROT,CHARLIE,MM-OUTRAS,ENT-NNE-CO,6680978.0
+ACC-00043,Cassiano e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,54435.0
+ACC-00044,Vieira Rodrigues - ME (ficticia),rep_departed,BRAVO não está no novo plano,BRAVO,ALFA,ENT-SE-S,ENT-SE-S,5246739.0
+ACC-00046,Moura (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,54440.0
+ACC-00048,Rodrigues e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,115541.0
+ACC-00052,Lopes (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,39715.0
+ACC-00053,Marques Abreu e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,132220.0
+ACC-00054,Montenegro (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,609709.0
+ACC-00056,Cassiano Freitas S.A. (ficticia),account_profile_changed,"segment: SMB -> MidMarket; employees: 72 -> 200; annual_revenue: 18,667,184 -> 52,025,397",HOTEL,FOXTROT,SMB-NACIONAL,MM-OUTRAS,608879.0
+ACC-00076,Jesus (ficticia),rep_departed,BRAVO não está no novo plano,BRAVO,ALFA,ENT-SE-S,ENT-SE-S,2795774.0
+ACC-00077,Brito Brito e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,90758.0
+ACC-00078,Siqueira (ficticia),removed_account,não consta na base do novo plano,GOLF,,SMB-NACIONAL,,65044.0
+ACC-00081,Caldeira (ficticia),removed_account,não consta na base do novo plano,CHARLIE,,ENT-NNE-CO,,5461873.0
+ACC-00083,Cirino (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,2839518.0
+ACC-00085,Barbosa Macedo - EI (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,38306.0
+ACC-00086,Aragão e Filhos (ficticia),removed_account,não consta na base do novo plano,ALFA,,ENT-SE-S,,4406684.0
+ACC-00087,Borges S.A. (ficticia),rep_departed,BRAVO não está no novo plano,BRAVO,JULIET,ENT-SE-S,ENT-SE-S,14550527.0
+ACC-00089,Guerra Araújo S.A. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,287459.0
+ACC-00095,Aragão - EI (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,127456.0
+ACC-00096,Araújo Moraes S/A (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1854928.0
+ACC-00105,Albuquerque - ME (ficticia),account_profile_changed,region: Sudeste -> Nordeste,DELTA,FOXTROT,MM-SE,MM-OUTRAS,691244.0
+ACC-00107,Montenegro da Luz S.A. (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,3761464.0
+ACC-00109,Nogueira (ficticia),account_profile_changed,"segment: SMB -> MidMarket; employees: 72 -> 145; annual_revenue: 20,255,591 -> 40,803,085",GOLF,DELTA,SMB-NACIONAL,MM-SE,522367.0
+ACC-00110,Pimenta (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,1053849.0
+ACC-00114,Caldeira e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,65114.0
+ACC-00126,Fogaça S.A. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1002906.0
+ACC-00127,Rios Caldeira Ltda. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1404688.0
+ACC-00128,Pinto (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1409500.0
+ACC-00129,da Costa Castro S.A. (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,846007.0
+ACC-00130,Alves (ficticia),account_profile_changed,region: Sudeste -> Norte,ECHO,FOXTROT,MM-SE,MM-OUTRAS,1708490.0
+ACC-00131,Sousa Farias - ME (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,53378.0
+ACC-00132,da Mata Castro e Filhos (ficticia),removed_account,não consta na base do novo plano,HOTEL,,SMB-NACIONAL,,238892.0
+ACC-00134,Câmara Alves e Filhos (ficticia),rep_departed,BRAVO não está no novo plano,BRAVO,JULIET,ENT-SE-S,ENT-SE-S,23599687.0
+ACC-00140,Andrade (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,146403.0
+ACC-00141,Peixoto - ME (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,1194560.0
+ACC-00142,Gomes - EI (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,370619.0
+ACC-00143,da Cunha Aparecida e Filhos (ficticia),rep_departed,BRAVO não está no novo plano,BRAVO,JULIET,ENT-SE-S,ENT-SE-S,5559585.0
+ACC-00144,Fonseca Lopes S/A (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1191123.0
+ACC-00149,Pimenta Nunes Ltda. (ficticia),removed_account,não consta na base do novo plano,ECHO,,MM-SE,,2279942.0
+ACC-00150,da Rosa Ltda. (ficticia),removed_account,não consta na base do novo plano,INDIA,,ENT-ESTRATEGICO,,28554839.0
+ACC-00152,Moraes Melo e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,71776.0
+ACC-00153,Ribeiro Barros Ltda. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,968909.0
+ACC-00154,Borges (ficticia),rep_departed,BRAVO não está no novo plano,BRAVO,JULIET,ENT-SE-S,ENT-SE-S,8126738.0
+ACC-00158,Leão (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,67750.0
+ACC-00160,Guerra (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,656867.0
+ACC-00161,Casa Grande Rezende e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,40014.0
+ACC-00164,Machado (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,107965.0
+ACC-00165,Porto da Mota - EI (ficticia),account_profile_changed,"region: Sudeste -> Centro-Oeste; employees: 2,094 -> 3,678; annual_revenue: 682,517,365 -> 1,198,923,899",BRAVO,CHARLIE,ENT-SE-S,ENT-NNE-CO,12744195.0
+ACC-00166,da Mota Macedo S/A (ficticia),removed_account,não consta na base do novo plano,HOTEL,,SMB-NACIONAL,,170351.0
+ACC-00167,da Costa (ficticia),account_profile_changed,"region: Sudeste -> Centro-Oeste; employees: 144 -> 118; annual_revenue: 28,284,344 -> 23,352,090",ECHO,FOXTROT,MM-SE,MM-OUTRAS,300737.0
+ACC-00169,Carvalho S.A. (ficticia),account_profile_changed,"segment: MidMarket -> Enterprise; employees: 719 -> 1,917; annual_revenue: 239,210,203 -> 637,954,348",DELTA,ALFA,MM-SE,ENT-SE-S,6257273.0
+ACC-00171,Azevedo Leão - ME (ficticia),removed_account,não consta na base do novo plano,GOLF,,SMB-NACIONAL,,23240.0
+ACC-00174,Mendes (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,78501.0
+ACC-00178,Gomes Ltda. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,48365.0
+ACC-00179,Silveira (ficticia),account_profile_changed,"segment: MidMarket -> Enterprise; employees: 772 -> 2,176; annual_revenue: 280,119,959 -> 789,793,362",DELTA,JULIET,MM-SE,ENT-SE-S,12342919.0
+ACC-00180,Martins Cardoso - EI (ficticia),removed_account,não consta na base do novo plano,HOTEL,,SMB-NACIONAL,,81231.0
+ACC-00182,da Luz - ME (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,159801.0
+ACC-00185,Ferreira S.A. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1015715.0
+ACC-00187,Costa Almeida - EI (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,152826.0
+ACC-00188,da Costa Cardoso - ME (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,46772.0
+ACC-00189,Nunes S.A. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,967160.0
+ACC-00190,Cavalcante (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,533431.0
+ACC-00193,Gonçalves (ficticia),account_profile_changed,region: Sudeste -> Sul,ECHO,KILO,MM-SE,MM-SUL,3473230.0
+ACC-00195,Caldeira Sampaio Ltda. (ficticia),removed_account,não consta na base do novo plano,ECHO,,MM-SE,,728088.0
+ACC-00200,Santos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,46265.0
+ACC-00202,Borges da Mota - ME (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,40208.0
+ACC-00204,Fernandes (ficticia),rep_departed,BRAVO não está no novo plano,BRAVO,JULIET,ENT-SE-S,ENT-SE-S,8692389.0
+ACC-00205,Monteiro Ltda. (ficticia),removed_account,não consta na base do novo plano,GOLF,,SMB-NACIONAL,,219590.0
+ACC-00206,Mendonça Cunha Ltda. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,150063.0
+ACC-00207,Peixoto (ficticia),account_profile_changed,"segment: Enterprise -> MidMarket; employees: 1,019 -> 789; annual_revenue: 194,914,194 -> 150,988,945",CHARLIE,FOXTROT,ENT-NNE-CO,MM-OUTRAS,2635037.0
+ACC-00208,Moreira S.A. (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,545663.0
+ACC-00210,Sales Melo e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,23299.0
+ACC-00211,Borges Ltda. (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,480445.0
+ACC-00213,Melo (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,38132.0
+ACC-00215,da Mata (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,67882.0
+ACC-00218,Brito (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,71802.0
+ACC-00219,da Rocha da Conceição Ltda. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,54942.0
+ACC-00220,da Rosa Albuquerque e Filhos (ficticia),removed_account,não consta na base do novo plano,GOLF,,SMB-NACIONAL,,242541.0
+ACC-00221,da Mota Aparecida S/A (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,113773.0
+ACC-00223,Albuquerque - EI (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,78428.0
+ACC-00225,Azevedo - ME (ficticia),removed_account,não consta na base do novo plano,ECHO,,MM-SE,,2566647.0
+ACC-00228,Barros (ficticia),account_profile_changed,"segment: SMB -> MidMarket; employees: 49 -> 136; annual_revenue: 21,469,645 -> 59,596,594",HOTEL,FOXTROT,SMB-NACIONAL,MM-OUTRAS,626043.0
+ACC-00231,das Neves (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,5992245.0
+ACC-00235,da Costa Cavalcanti - EI (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,377433.0
+ACC-00236,Castro S/A (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,832712.0
+ACC-00238,da Conceição Ltda. (ficticia),account_profile_changed,"segment: MidMarket -> Enterprise; employees: 928 -> 2,222; annual_revenue: 374,707,944 -> 897,446,344",FOXTROT,INDIA,MM-OUTRAS,ENT-ESTRATEGICO,20666477.0
+ACC-00239,da Luz Viana e Filhos (ficticia),account_profile_changed,region: Nordeste -> Sudeste,FOXTROT,ECHO,MM-OUTRAS,MM-SE,806082.0
+ACC-00241,Ramos Cassiano Ltda. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1593389.0
+ACC-00243,Martins e Filhos (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,862444.0
+ACC-00244,Peixoto S/A (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,134476.0
+ACC-00246,Pereira (ficticia),removed_account,não consta na base do novo plano,GOLF,,SMB-NACIONAL,,106571.0
+ACC-00252,Sales (ficticia),account_profile_changed,"segment: MidMarket -> SMB; employees: 122 -> 64; annual_revenue: 20,991,262 -> 11,062,968",DELTA,LIMA,MM-SE,SMB-NACIONAL,219894.0
+ACC-00254,Moraes (ficticia),removed_account,não consta na base do novo plano,GOLF,,SMB-NACIONAL,,38862.0
+ACC-00258,da Paz Macedo e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,66146.0
+ACC-00260,Santos Castro Ltda. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,81434.0
+ACC-00261,Novaes - ME (ficticia),account_profile_changed,region: Sudeste -> Sul,DELTA,KILO,MM-SE,MM-SUL,742396.0
+ACC-00266,Azevedo da Mota - ME (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1914834.0
+ACC-00267,Viana (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,82421.0
+ACC-00268,Oliveira Gomes S.A. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,109824.0
+ACC-00276,Pinto S/A (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,117144.0
+ACC-00279,Macedo S.A. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,132545.0
+ACC-00282,Cavalcante Cavalcanti S/A (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1333957.0
+ACC-00286,Barbosa Macedo Ltda. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,396834.0
+ACC-00294,Pacheco Ltda. (ficticia),removed_account,não consta na base do novo plano,HOTEL,,SMB-NACIONAL,,211466.0
+ACC-00296,Cavalcanti (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,139458.0
+ACC-00298,Sá Câmara e Filhos (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,435158.0
+ACC-00301,Ramos Azevedo e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,129737.0
+ACC-00302,Aparecida Andrade Ltda. (ficticia),rules_changed,regra 'ent-nne-co' (ENT-NNE-CO) -> 'ent-estrategico' (ENT-ESTRATEGICO),CHARLIE,INDIA,ENT-NNE-CO,ENT-ESTRATEGICO,38876382.0
+ACC-00303,da Costa - EI (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,22795.0
+ACC-00304,Gomes Marques Ltda. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,102987.0
+ACC-00305,Leão Rezende S/A (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1724112.0
+ACC-00308,Araújo (ficticia),account_profile_changed,"segment: SMB -> MidMarket; employees: 37 -> 103; annual_revenue: 8,973,487 -> 24,983,946",HOTEL,ECHO,SMB-NACIONAL,MM-SE,238138.0
+ACC-00311,Aragão Ltda. (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,722455.0
+ACC-00312,Azevedo Teixeira - EI (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1502231.0
+ACC-00314,Vasconcelos (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,312900.0
+ACC-00319,da Luz Aragão S.A. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,44659.0
+ACC-00323,Mendonça e Filhos (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1414381.0
+ACC-00324,Duarte - EI (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,53783.0
+ACC-00328,Lopes Machado S.A. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,106270.0
+ACC-00329,Dias - ME (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1898982.0
+ACC-00331,Rodrigues Melo S/A (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,134710.0
+ACC-00337,Cassiano Ribeiro - ME (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,25455.0
+ACC-00340,da Mata Sampaio Ltda. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,957222.0
+ACC-00342,Sousa Porto S/A (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,16326.0
+ACC-00347,da Mata - ME (ficticia),account_profile_changed,"segment: MidMarket -> Enterprise; employees: 457 -> 1,340; annual_revenue: 176,957,838 -> 519,106,228",DELTA,JULIET,MM-SE,ENT-SE-S,5191970.0
+ACC-00349,da Paz e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,83957.0
+ACC-00350,Gonçalves Peixoto S/A (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,52462.0
+ACC-00353,Garcia Nascimento e Filhos (ficticia),account_profile_changed,"segment: SMB -> MidMarket; employees: 91 -> 255; annual_revenue: 33,360,435 -> 93,793,494",HOTEL,DELTA,SMB-NACIONAL,MM-SE,1005507.0
+ACC-00358,Gonçalves Ltda. (ficticia),removed_account,não consta na base do novo plano,INDIA,,ENT-ESTRATEGICO,,16400292.0
+ACC-00364,Cavalcanti e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,138153.0
+ACC-00365,Rodrigues (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,59360.0
+ACC-00369,Ramos S/A (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,720671.0
+ACC-00370,Duarte Pereira - ME (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,890049.0
+ACC-00377,Farias Barros - EI (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1992118.0
+ACC-00380,Cunha Fernandes - ME (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,19983.0
+ACC-00381,Câmara Carvalho S.A. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1378903.0
+ACC-00385,Cirino Sales - EI (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,84563.0
+ACC-00389,das Neves Viana - ME (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,134608.0
+ACC-00394,da Paz S/A (ficticia),account_profile_changed,"segment: SMB -> MidMarket; employees: 98 -> 248; annual_revenue: 33,459,620 -> 84,861,879",GOLF,FOXTROT,SMB-NACIONAL,MM-OUTRAS,921635.0
+ACC-00398,Dias S/A (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,64894.0
+ACC-00399,Carvalho Andrade Ltda. (ficticia),account_profile_changed,region: Sudeste -> Sul,ECHO,KILO,MM-SE,MM-SUL,461314.0
+ACC-00400,Teixeira Santos - ME (ficticia),account_profile_changed,region: Sudeste -> Centro-Oeste,ECHO,FOXTROT,MM-SE,MM-OUTRAS,2349870.0
+ACC-00401,Novaes Siqueira - EI (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,596580.0
+ACC-00402,Monteiro - EI (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,93570.0
+ACC-00405,Porto - ME (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1417780.0
+ACC-00408,Vasconcelos Rodrigues - ME (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,988783.0
+ACC-00410,Vieira S.A. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,28264.0
+ACC-00411,Dias Ltda. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,128126.0
+ACC-00412,Sá e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,8509.0
+ACC-00414,Freitas - ME (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,468447.0
+ACC-00421,Pereira S.A. (ficticia),account_profile_changed,"segment: SMB -> MidMarket; employees: 55 -> 130; annual_revenue: 10,495,845 -> 24,922,506",GOLF,DELTA,SMB-NACIONAL,MM-SE,464718.0
+ACC-00422,Oliveira S.A. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,62077.0
+ACC-00424,da Luz Ltda. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,40619.0
+ACC-00429,Vieira Fonseca - EI (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,41680.0
+ACC-00430,Campos Costa S.A. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,158164.0
+ACC-00433,Cardoso Ltda. (ficticia),account_profile_changed,"segment: SMB -> MidMarket; employees: 53 -> 147; annual_revenue: 18,168,175 -> 50,522,090",HOTEL,DELTA,SMB-NACIONAL,MM-SE,675268.0
+ACC-00434,Machado - ME (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,41958.0
+ACC-00437,da Rosa Cavalcante S.A. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,23786.0
+ACC-00439,da Cunha S.A. (ficticia),removed_account,não consta na base do novo plano,ALFA,,ENT-SE-S,,9008554.0
+ACC-00440,Pastor Pacheco S.A. (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,197839.0
+ACC-00441,Ribeiro Pinto e Filhos (ficticia),account_profile_changed,"segment: MidMarket -> SMB; employees: 106 -> 88; annual_revenue: 41,544,964 -> 34,729,778",FOXTROT,LIMA,MM-OUTRAS,SMB-NACIONAL,555293.0
+ACC-00442,Ramos - EI (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1905540.0
+ACC-00449,Teixeira Freitas - EI (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,33808.0
+ACC-00450,Dias S.A. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,103191.0
+ACC-00451,Casa Grande Brito S/A (ficticia),account_profile_changed,"segment: MidMarket -> Enterprise; employees: 514 -> 1,173; annual_revenue: 102,181,634 -> 233,255,724",FOXTROT,CHARLIE,MM-OUTRAS,ENT-NNE-CO,2942895.0
+ACC-00452,Duarte Oliveira e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,160663.0
+ACC-00453,Monteiro Moraes - ME (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,2218369.0
+ACC-00456,Caldeira - ME (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,157550.0
+ACC-00459,Cardoso S/A (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,388576.0
+ACC-00461,Aparecida S/A (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,22690.0
+ACC-00463,Duarte Pimenta Ltda. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,477798.0
+ACC-00469,Jesus Montenegro - EI (ficticia),account_profile_changed,"segment: Enterprise -> MidMarket; employees: 1,026 -> 698; annual_revenue: 395,752,505 -> 269,323,818",ALFA,KILO,ENT-SE-S,MM-SUL,4583773.0
+ACC-00471,Novais Duarte e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,151445.0
+ACC-00475,Sales Santos - ME (ficticia),account_profile_changed,"segment: MidMarket -> SMB; employees: 131 -> 91; annual_revenue: 27,957,647 -> 19,453,890",FOXTROT,LIMA,MM-OUTRAS,SMB-NACIONAL,218513.0
+ACC-00477,da Rocha Aparecida Ltda. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,815871.0
+ACC-00480,Porto da Conceição S/A (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1855825.0
+ACC-00488,da Rosa - EI (ficticia),removed_account,não consta na base do novo plano,GOLF,,SMB-NACIONAL,,333947.0
+ACC-00494,Machado Sá Ltda. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,405706.0
+ACC-00495,da Luz e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,67842.0
+ACC-00496,Araújo Rios S/A (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,86032.0
+ACC-00502,Moura - ME (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,538513.0
+ACC-00503,Araújo - EI (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,1307297.0
+ACC-00504,Oliveira Nascimento S.A. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,35497.0
+ACC-00506,Rodrigues S.A. (ficticia),removed_account,não consta na base do novo plano,GOLF,,SMB-NACIONAL,,94045.0
+ACC-00510,Nogueira S/A (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,121098.0
+ACC-00517,Andrade e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,68163.0
+ACC-00520,da Cruz e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,28693.0
+ACC-00526,Pires Rocha - ME (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,27668.0
+ACC-00527,Aragão (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,115896.0
+ACC-00528,da Rosa Garcia S.A. (ficticia),rep_departed,BRAVO não está no novo plano,BRAVO,JULIET,ENT-SE-S,ENT-SE-S,9446114.0
+ACC-00529,da Rosa Santos S.A. (ficticia),removed_account,não consta na base do novo plano,ECHO,,MM-SE,,1824428.0
+ACC-00530,Gomes da Cruz Ltda. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,19365.0
+ACC-00531,Farias Ramos S/A (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,91686.0
+ACC-00537,Gonçalves da Costa - EI (ficticia),account_profile_changed,"segment: MidMarket -> Enterprise; employees: 779 -> 1,395; annual_revenue: 214,691,951 -> 384,474,368",ECHO,ALFA,MM-SE,ENT-SE-S,5715316.0
+ACC-00538,Silveira - ME (ficticia),account_profile_changed,"segment: SMB -> MidMarket; employees: 36 -> 107; annual_revenue: 15,881,310 -> 47,554,616",GOLF,DELTA,SMB-NACIONAL,MM-SE,395946.0
+ACC-00539,Sousa Casa Grande S/A (ficticia),removed_account,não consta na base do novo plano,HOTEL,,SMB-NACIONAL,,342007.0
+ACC-00546,Jesus S.A. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,106117.0
+ACC-00548,Cunha - EI (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,743954.0
+ACC-00550,Nascimento - EI (ficticia),removed_account,não consta na base do novo plano,DELTA,,MM-SE,,3249729.0
+ACC-00551,Moura e Filhos (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,3324258.0
+ACC-00553,Sampaio Câmara Ltda. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,66026.0
+ACC-00557,Cunha Sales - EI (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,31761.0
+ACC-00562,Nunes Gomes e Filhos (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,738936.0
+ACC-00564,Lopes S.A. (ficticia),removed_account,não consta na base do novo plano,ECHO,,MM-SE,,683660.0
+ACC-00565,Fernandes - EI (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,714414.0
+ACC-00566,Fogaça Novaes - ME (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,28707.0
+ACC-00571,da Rocha - ME (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,156599.0
+ACC-00572,Silveira - EI (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,882822.0
+ACC-00579,Mendes Dias S.A. (ficticia),rules_changed,regra 'mm-outras' (MM-OUTRAS) -> 'mm-sul' (MM-SUL),FOXTROT,KILO,MM-OUTRAS,MM-SUL,567648.0
+ACC-00583,Macedo da Rocha e Filhos (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,HOTEL,SMB-NACIONAL,SMB-NACIONAL,62821.0
+ACC-00590,Machado Freitas - ME (ficticia),removed_account,não consta na base do novo plano,HOTEL,,SMB-NACIONAL,,390530.0
+ACC-00592,Camargo e Filhos (ficticia),removed_account,não consta na base do novo plano,HOTEL,,SMB-NACIONAL,,310685.0
+ACC-00594,Moreira Mendes Ltda. (ficticia),rebalanced,carga redistribuída dentro de SMB-NACIONAL,GOLF,LIMA,SMB-NACIONAL,SMB-NACIONAL,19189.0
+ACC-00595,da Rosa S/A (ficticia),removed_account,não consta na base do novo plano,FOXTROT,,MM-OUTRAS,,488551.0
+ACC-00596,Almeida Ltda. (ficticia),account_profile_changed,"segment: MidMarket -> Enterprise; employees: 811 -> 1,080; annual_revenue: 267,473,685 -> 356,243,772",DELTA,JULIET,MM-SE,ENT-SE-S,3517179.0
+ACC-00601,da Paz e Filhos (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,264640.0
+ACC-00602,Martins Freitas e Filhos (ficticia),new_account,entrou via regra 'mm-outras',,FOXTROT,,MM-OUTRAS,2182381.0
+ACC-00603,Marques - EI (ficticia),new_account,entrou via regra 'mm-se',,ECHO,,MM-SE,398194.0
+ACC-00604,Pereira (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,243856.0
+ACC-00605,Moraes - ME (ficticia),new_account,entrou via regra 'ent-nne-co',,CHARLIE,,ENT-NNE-CO,5069966.0
+ACC-00606,Pinto (ficticia),new_account,entrou via regra 'mm-se',,ECHO,,MM-SE,1303830.0
+ACC-00607,Gonçalves (ficticia),new_account,entrou via regra 'mm-se',,DELTA,,MM-SE,3500539.0
+ACC-00608,Araújo Caldeira S/A (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,524728.0
+ACC-00609,Cassiano (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,312099.0
+ACC-00610,Castro - EI (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,124578.0
+ACC-00611,Cardoso (ficticia),new_account,entrou via regra 'mm-se',,ECHO,,MM-SE,563753.0
+ACC-00612,Peixoto (ficticia),new_account,entrou via regra 'mm-se',,DELTA,,MM-SE,279564.0
+ACC-00613,Oliveira (ficticia),new_account,entrou via regra 'mm-se',,ECHO,,MM-SE,317647.0
+ACC-00614,Garcia Azevedo S/A (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,549791.0
+ACC-00615,Cirino S/A (ficticia),new_account,entrou via regra 'mm-outras',,FOXTROT,,MM-OUTRAS,2566231.0
+ACC-00616,da Rocha da Mota S/A (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,406717.0
+ACC-00617,Pacheco e Filhos (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,20526.0
+ACC-00618,Brito - EI (ficticia),new_account,entrou via regra 'mm-outras',,FOXTROT,,MM-OUTRAS,1180958.0
+ACC-00619,Viana (ficticia),new_account,entrou via regra 'mm-outras',,FOXTROT,,MM-OUTRAS,1648079.0
+ACC-00620,Farias (ficticia),new_account,entrou via regra 'smb',,HOTEL,,SMB-NACIONAL,80350.0
+ACC-00621,Cavalcante (ficticia),new_account,entrou via regra 'mm-se',,ECHO,,MM-SE,926556.0
+ACC-00622,Barros Vasconcelos Ltda. (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,317887.0
+ACC-00623,Pastor Ltda. (ficticia),new_account,entrou via regra 'mm-sul',,KILO,,MM-SUL,933842.0
+ACC-00624,Siqueira (ficticia),new_account,entrou via regra 'mm-outras',,FOXTROT,,MM-OUTRAS,1514076.0
+ACC-00625,Rocha Pereira S/A (ficticia),new_account,entrou via regra 'mm-outras',,FOXTROT,,MM-OUTRAS,1275388.0
+ACC-00626,da Rosa - ME (ficticia),new_account,entrou via regra 'mm-outras',,FOXTROT,,MM-OUTRAS,1592504.0
+ACC-00627,Silva (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,302100.0
+ACC-00628,Aparecida (ficticia),new_account,entrou via regra 'mm-sul',,KILO,,MM-SUL,2842135.0
+ACC-00629,Leão (ficticia),new_account,entrou via regra 'mm-sul',,KILO,,MM-SUL,959736.0
+ACC-00630,Fogaça S.A. (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,47842.0
+ACC-00631,Rios e Filhos (ficticia),new_account,entrou via regra 'mm-se',,DELTA,,MM-SE,1534350.0
+ACC-00632,Oliveira das Neves S/A (ficticia),new_account,entrou via regra 'smb',,HOTEL,,SMB-NACIONAL,31142.0
+ACC-00633,Macedo (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,33600.0
+ACC-00634,Casa Grande S/A (ficticia),new_account,entrou via regra 'mm-outras',,FOXTROT,,MM-OUTRAS,4998760.0
+ACC-00635,Vieira S/A (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,418015.0
+ACC-00636,Sousa Almeida Ltda. (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,215669.0
+ACC-00637,Silva - EI (ficticia),new_account,entrou via regra 'mm-se',,ECHO,,MM-SE,2263062.0
+ACC-00638,da Luz (ficticia),new_account,entrou via regra 'smb',,HOTEL,,SMB-NACIONAL,38434.0
+ACC-00639,Fernandes (ficticia),new_account,entrou via regra 'smb',,HOTEL,,SMB-NACIONAL,54728.0
+ACC-00640,Borges (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,338024.0
+ACC-00641,Borges e Filhos (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,196858.0
+ACC-00642,Rocha Guerra S.A. (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,507256.0
+ACC-00643,Duarte (ficticia),new_account,entrou via regra 'smb',,HOTEL,,SMB-NACIONAL,104407.0
+ACC-00644,Ferreira (ficticia),new_account,entrou via regra 'smb',,HOTEL,,SMB-NACIONAL,85470.0
+ACC-00645,Cirino - EI (ficticia),new_account,entrou via regra 'mm-se',,ECHO,,MM-SE,521471.0
+ACC-00646,Viana Correia e Filhos (ficticia),new_account,entrou via regra 'mm-se',,DELTA,,MM-SE,853547.0
+ACC-00647,Rios S.A. (ficticia),new_account,entrou via regra 'smb',,LIMA,,SMB-NACIONAL,567630.0
+ACC-00648,Câmara (ficticia),new_account,entrou via regra 'smb',,HOTEL,,SMB-NACIONAL,158132.0

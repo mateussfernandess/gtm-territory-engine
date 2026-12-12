@@ -1,0 +1,72 @@
+# Plano de territórios FY2026 — regras 100% fictícias, apenas para demonstração.
+plan: FY2026
+fiscal_year: 2026
+
+balance:
+  metric: potential   # potential | accounts
+  tolerance: 0.15     # folga sobre a carga-alvo antes de mover conta do dono atual
+  sticky: true        # tenta manter o dono anterior (quando --previous é informado)
+
+reps:
+  - {id: ALFA,    name: "Vendedor Alfa"}
+  - {id: BRAVO,   name: "Vendedor Bravo"}
+  - {id: CHARLIE, name: "Vendedor Charlie"}
+  - {id: DELTA,   name: "Vendedor Delta"}
+  - {id: ECHO,    name: "Vendedor Echo"}
+  - {id: FOXTROT, name: "Vendedor Foxtrot"}
+  - {id: GOLF,    name: "Vendedor Golf"}
+  - {id: HOTEL,   name: "Vendedor Hotel", capacity: 0.5}   # meio período / ramp-up
+  - {id: INDIA,   name: "Vendedor India"}
+
+territories:
+  - {id: ENT-ESTRATEGICO, name: "Enterprise Estratégico (verticais-chave)", reps: [INDIA]}
+  - {id: ENT-SE-S,        name: "Enterprise Sudeste + Sul",                 reps: [ALFA, BRAVO]}
+  - {id: ENT-NNE-CO,      name: "Enterprise Norte/Nordeste/Centro-Oeste",   reps: [CHARLIE]}
+  - {id: MM-SE,           name: "MidMarket Sudeste",                        reps: [DELTA, ECHO]}
+  - {id: MM-OUTRAS,       name: "MidMarket demais regiões",                 reps: [FOXTROT]}
+  - {id: SMB-NACIONAL,    name: "SMB Nacional",                             reps: [GOLF, HOTEL]}
+
+# Menor `priority` é avaliada primeiro; a primeira regra que bate vence.
+rules:
+  - id: ent-estrategico
+    priority: 10
+    territory: ENT-ESTRATEGICO
+    description: "Grandes contas de Tecnologia e Financeiro, qualquer região"
+    when:
+      industry: [Tecnologia, Financeiro]
+      employees: {min: 2000}
+
+  - id: ent-se-s
+    priority: 20
+    territory: ENT-SE-S
+    when:
+      segment: Enterprise
+      region: [Sudeste, Sul]
+
+  - id: ent-nne-co
+    priority: 30
+    territory: ENT-NNE-CO
+    when:
+      segment: Enterprise
+      region: [Norte, Nordeste, Centro-Oeste]
+
+  - id: mm-se
+    priority: 40
+    territory: MM-SE
+    when:
+      segment: MidMarket
+      region: Sudeste
+
+  - id: mm-outras
+    priority: 50
+    territory: MM-OUTRAS
+    when:
+      segment: MidMarket
+
+  - id: smb
+    priority: 90
+    territory: SMB-NACIONAL
+    when:
+      segment: SMB
+
+fallback: SMB-NACIONAL

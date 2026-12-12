@@ -1,0 +1,601 @@
+account_id,name,region,industry,employees,annual_revenue,potential
+ACC-00001,Alves e Filhos (ficticia),Nordeste,Financeiro,140,31285458.0,464564.0
+ACC-00002,da Cruz (ficticia),Nordeste,Logistica,354,56475321.0,640123.0
+ACC-00003,Carvalho Sousa S/A (ficticia),Sudeste,Logistica,173,37390868.0,598493.0
+ACC-00004,Pastor - ME (ficticia),Sudeste,Saude,204,43777202.0,549924.0
+ACC-00005,Alves S/A (ficticia),Sul,Educacao,63,20860422.0,249226.0
+ACC-00006,da Conceição Montenegro - EI (ficticia),Centro-Oeste,Logistica,2531,439482990.0,6390954.0
+ACC-00007,Novais S.A. (ficticia),Norte,Industria,424,153221538.0,1923096.0
+ACC-00008,Câmara (ficticia),Sudeste,Industria,57,23366871.0,340705.0
+ACC-00009,Pastor (ficticia),Centro-Oeste,Educacao,259,55128696.0,730506.0
+ACC-00010,Abreu (ficticia),Nordeste,Saude,247,76629765.0,1235760.0
+ACC-00011,Sampaio Lima Ltda. (ficticia),Sudeste,Educacao,177,71305437.0,626989.0
+ACC-00012,Cassiano (ficticia),Sul,Financeiro,19,3227275.0,65469.0
+ACC-00013,Teixeira Fernandes S/A (ficticia),Sul,Agro,193,51857087.0,758652.0
+ACC-00014,Garcia S/A (ficticia),Sudeste,Financeiro,47,17582895.0,360051.0
+ACC-00015,Ferreira (ficticia),Nordeste,Varejo,17,6941625.0,66306.0
+ACC-00016,Aparecida (ficticia),Sul,Logistica,291,76965364.0,1057183.0
+ACC-00017,Nascimento (ficticia),Centro-Oeste,Financeiro,255,97047803.0,1657960.0
+ACC-00018,Pires (ficticia),Nordeste,Saude,667,201637103.0,3577137.0
+ACC-00019,Oliveira (ficticia),Sudeste,Industria,526,103018037.0,1581781.0
+ACC-00020,Santos Azevedo S/A (ficticia),Sudeste,Varejo,413,136159234.0,1253407.0
+ACC-00021,Vargas da Rocha S/A (ficticia),Sul,Industria,262,108311554.0,1220767.0
+ACC-00022,Brito Garcia Ltda. (ficticia),Sudeste,Saude,95,17909157.0,304331.0
+ACC-00023,Porto (ficticia),Sudeste,Industria,78,28383006.0,469602.0
+ACC-00024,Castro (ficticia),Nordeste,Agro,5,931506.0,12615.0
+ACC-00025,Fogaça (ficticia),Sudeste,Industria,131,19932600.0,219854.0
+ACC-00026,Rios da Mata e Filhos (ficticia),Nordeste,Financeiro,43,15079813.0,229184.0
+ACC-00027,Pereira e Filhos (ficticia),Sudeste,Agro,1139,253882158.0,3595870.0
+ACC-00028,Nascimento Siqueira S.A. (ficticia),Sudeste,Educacao,5,1385368.0,16546.0
+ACC-00029,Martins Garcia Ltda. (ficticia),Nordeste,Educacao,19,7413377.0,63436.0
+ACC-00030,Rodrigues Duarte S/A (ficticia),Nordeste,Saude,110,25691990.0,531576.0
+ACC-00031,Andrade Dias - ME (ficticia),Sul,Tecnologia,37,6111530.0,154218.0
+ACC-00032,Azevedo (ficticia),Sul,Agro,271,79784439.0,1485745.0
+ACC-00033,Nunes Silva Ltda. (ficticia),Sudeste,Agro,5,1177874.0,20112.0
+ACC-00034,Rezende Monteiro - ME (ficticia),Centro-Oeste,Agro,744,146150651.0,2808779.0
+ACC-00035,Casa Grande (ficticia),Sudeste,Educacao,150,25072437.0,263711.0
+ACC-00036,Carvalho (ficticia),Norte,Tecnologia,271,109864149.0,1709080.0
+ACC-00037,Souza Novais - EI (ficticia),Norte,Industria,427,138209531.0,1553178.0
+ACC-00038,Souza (ficticia),Nordeste,Educacao,237,102007615.0,1210015.0
+ACC-00039,Pacheco (ficticia),Sul,Financeiro,35,10050858.0,247232.0
+ACC-00040,Fonseca (ficticia),Nordeste,Industria,117,35306553.0,481619.0
+ACC-00041,Carvalho Moraes - ME (ficticia),Sul,Financeiro,25,4933101.0,107943.0
+ACC-00042,Sá S/A (ficticia),Nordeste,Tecnologia,295,127345305.0,2057187.0
+ACC-00043,Cassiano e Filhos (ficticia),Nordeste,Financeiro,12,2814323.0,49706.0
+ACC-00044,Vieira Rodrigues - ME (ficticia),Sul,Agro,2125,478839798.0,5246739.0
+ACC-00045,Gomes - ME (ficticia),Sudeste,Varejo,658,99399919.0,1290928.0
+ACC-00046,Moura (ficticia),Nordeste,Logistica,10,3182721.0,54440.0
+ACC-00047,Novaes (ficticia),Sudeste,Varejo,170,68064346.0,644316.0
+ACC-00048,Rodrigues e Filhos (ficticia),Nordeste,Varejo,27,11331290.0,115541.0
+ACC-00049,Rodrigues - EI (ficticia),Nordeste,Saude,470,201032699.0,2645343.0
+ACC-00050,Vargas (ficticia),Sudeste,Logistica,238,37469746.0,454909.0
+ACC-00051,Camargo (ficticia),Norte,Tecnologia,7,1853338.0,38236.0
+ACC-00052,Lopes (ficticia),Sudeste,Industria,13,2819402.0,39715.0
+ACC-00053,Marques Abreu e Filhos (ficticia),Sudeste,Financeiro,56,14299255.0,308869.0
+ACC-00054,Montenegro (ficticia),Sul,Varejo,341,62949461.0,609709.0
+ACC-00055,Montenegro Caldeira e Filhos (ficticia),Centro-Oeste,Tecnologia,451,148366091.0,3651140.0
+ACC-00056,Cassiano Freitas S.A. (ficticia),Norte,Industria,72,18667184.0,307600.0
+ACC-00057,Peixoto Ltda. (ficticia),Centro-Oeste,Tecnologia,54,19760019.0,367477.0
+ACC-00058,Almeida (ficticia),Nordeste,Financeiro,68,21510015.0,460953.0
+ACC-00059,Fonseca Ltda. (ficticia),Centro-Oeste,Saude,31,10374289.0,176099.0
+ACC-00060,Araújo da Costa - EI (ficticia),Sudeste,Educacao,66,19106766.0,166159.0
+ACC-00061,Barros e Filhos (ficticia),Centro-Oeste,Saude,51,17730416.0,321313.0
+ACC-00062,Cardoso Ribeiro - ME (ficticia),Nordeste,Industria,136,47850063.0,588181.0
+ACC-00063,da Luz Moura - EI (ficticia),Sul,Tecnologia,66,18917240.0,415299.0
+ACC-00064,Cunha (ficticia),Sudeste,Logistica,233,52004512.0,493778.0
+ACC-00065,Silva das Neves - ME (ficticia),Nordeste,Tecnologia,1368,524663735.0,13028337.0
+ACC-00066,Macedo (ficticia),Nordeste,Industria,239,101632600.0,1189107.0
+ACC-00067,Campos (ficticia),Sul,Educacao,83,36105986.0,404738.0
+ACC-00068,Câmara Azevedo Ltda. (ficticia),Sudeste,Agro,288,120718780.0,1783266.0
+ACC-00069,Pastor - EI (ficticia),Sudeste,Financeiro,46,17468229.0,366535.0
+ACC-00070,Pastor Câmara S/A (ficticia),Centro-Oeste,Financeiro,55,12119144.0,292052.0
+ACC-00071,Santos e Filhos (ficticia),Sudeste,Industria,71,12018075.0,184880.0
+ACC-00072,da Conceição S/A (ficticia),Sudeste,Logistica,77,20546914.0,351621.0
+ACC-00073,Farias S/A (ficticia),Sudeste,Educacao,140,33541731.0,434947.0
+ACC-00074,da Mota Rios - ME (ficticia),Centro-Oeste,Industria,570,168987241.0,2512972.0
+ACC-00075,Nogueira Cardoso e Filhos (ficticia),Sul,Logistica,44,16159194.0,273063.0
+ACC-00076,Jesus (ficticia),Sudeste,Varejo,1090,190950820.0,2795774.0
+ACC-00077,Brito Brito e Filhos (ficticia),Centro-Oeste,Educacao,35,7472433.0,90758.0
+ACC-00078,Siqueira (ficticia),Nordeste,Logistica,30,6770444.0,65044.0
+ACC-00079,Rocha e Filhos (ficticia),Sul,Varejo,35,13169449.0,129527.0
+ACC-00080,Araújo - ME (ficticia),Centro-Oeste,Industria,6,1737061.0,24006.0
+ACC-00081,Caldeira (ficticia),Nordeste,Saude,1053,462705292.0,5461873.0
+ACC-00082,Correia Correia - EI (ficticia),Sudeste,Logistica,24,6455912.0,64982.0
+ACC-00083,Cirino (ficticia),Centro-Oeste,Tecnologia,339,121754528.0,2839518.0
+ACC-00084,Martins (ficticia),Norte,Logistica,117,40769399.0,599110.0
+ACC-00085,Barbosa Macedo - EI (ficticia),Sul,Agro,13,2361602.0,38306.0
+ACC-00086,Aragão e Filhos (ficticia),Sudeste,Logistica,1476,299393446.0,4406684.0
+ACC-00087,Borges S.A. (ficticia),Sul,Agro,3175,919042267.0,14550527.0
+ACC-00088,Jesus Mendonça - ME (ficticia),Sudeste,Tecnologia,56,13085995.0,316105.0
+ACC-00089,Guerra Araújo S.A. (ficticia),Sul,Educacao,164,26012040.0,220988.0
+ACC-00090,da Luz (ficticia),Sudeste,Educacao,5,1169488.0,15080.0
+ACC-00091,da Paz (ficticia),Sudeste,Industria,131,23014589.0,342853.0
+ACC-00092,Sampaio (ficticia),Norte,Agro,738,209925845.0,2760130.0
+ACC-00093,da Rocha Cunha S/A (ficticia),Sudeste,Educacao,73,21314405.0,213798.0
+ACC-00094,Souza Ltda. (ficticia),Centro-Oeste,Agro,240,55505983.0,643087.0
+ACC-00095,Aragão - EI (ficticia),Sudeste,Saude,43,8920879.0,127456.0
+ACC-00096,Araújo Moraes S/A (ficticia),Sul,Financeiro,244,108373378.0,1854928.0
+ACC-00097,Azevedo Peixoto S/A (ficticia),Sul,Saude,61,14169897.0,241289.0
+ACC-00098,Guerra Campos - EI (ficticia),Norte,Agro,171,30912746.0,403691.0
+ACC-00099,Pacheco Peixoto S/A (ficticia),Sul,Varejo,92,20768404.0,191514.0
+ACC-00100,Leão e Filhos (ficticia),Sul,Varejo,12,2346217.0,35742.0
+ACC-00101,Rios Silva Ltda. (ficticia),Sudeste,Logistica,26,8629278.0,97322.0
+ACC-00102,da Luz Gonçalves S.A. (ficticia),Sudeste,Agro,109,26073447.0,374401.0
+ACC-00103,Marques (ficticia),Nordeste,Tecnologia,118,51244693.0,889552.0
+ACC-00104,Sá (ficticia),Nordeste,Saude,157,49548835.0,772681.0
+ACC-00105,Albuquerque - ME (ficticia),Sudeste,Varejo,234,51349632.0,691244.0
+ACC-00106,Barbosa - EI (ficticia),Sudeste,Financeiro,69,26658040.0,570105.0
+ACC-00107,Montenegro da Luz S.A. (ficticia),Sul,Industria,609,209672864.0,3761464.0
+ACC-00108,Freitas da Paz S.A. (ficticia),Sudeste,Financeiro,15,4226191.0,72724.0
+ACC-00109,Nogueira (ficticia),Sudeste,Agro,72,20255591.0,374826.0
+ACC-00110,Pimenta (ficticia),Sul,Varejo,412,73088003.0,1053849.0
+ACC-00111,Rios - EI (ficticia),Sudeste,Financeiro,3904,1260500468.0,19789519.0
+ACC-00112,Ribeiro (ficticia),Sudeste,Financeiro,107,21875802.0,461076.0
+ACC-00113,Carvalho Ltda. (ficticia),Centro-Oeste,Educacao,97,26432930.0,211701.0
+ACC-00114,Caldeira e Filhos (ficticia),Sul,Agro,24,5675168.0,101143.0
+ACC-00115,da Mata da Paz - EI (ficticia),Nordeste,Educacao,124,27989237.0,341946.0
+ACC-00116,Silva Fernandes S.A. (ficticia),Sudeste,Educacao,90,30311115.0,307199.0
+ACC-00117,da Cunha (ficticia),Sudeste,Saude,22,9422640.0,173967.0
+ACC-00118,Borges e Filhos (ficticia),Norte,Saude,140,34051506.0,530833.0
+ACC-00119,da Mota (ficticia),Centro-Oeste,Financeiro,151,45701902.0,1070168.0
+ACC-00120,Abreu Ltda. (ficticia),Centro-Oeste,Saude,121,49514178.0,959142.0
+ACC-00121,Porto da Luz S.A. (ficticia),Centro-Oeste,Financeiro,5,1980824.0,33957.0
+ACC-00122,Novais (ficticia),Sudeste,Agro,96,24339570.0,374607.0
+ACC-00123,Camargo S/A (ficticia),Nordeste,Industria,84,37315521.0,520430.0
+ACC-00124,Nogueira Andrade Ltda. (ficticia),Sudeste,Educacao,424,158326495.0,1973045.0
+ACC-00125,Lopes Cardoso S/A (ficticia),Norte,Saude,44,13138338.0,217081.0
+ACC-00126,Fogaça S.A. (ficticia),Sul,Agro,524,94274679.0,1002906.0
+ACC-00127,Rios Caldeira Ltda. (ficticia),Sul,Logistica,249,85892798.0,1404688.0
+ACC-00128,Pinto (ficticia),Sul,Educacao,400,135215901.0,1409500.0
+ACC-00129,da Costa Castro S.A. (ficticia),Sul,Industria,128,43436583.0,846007.0
+ACC-00130,Alves (ficticia),Sudeste,Tecnologia,283,107005387.0,1708490.0
+ACC-00131,Sousa Farias - ME (ficticia),Sudeste,Varejo,31,5077716.0,53378.0
+ACC-00132,da Mata Castro e Filhos (ficticia),Sudeste,Logistica,69,22064711.0,238892.0
+ACC-00133,Marques Ferreira Ltda. (ficticia),Sudeste,Saude,145,31850197.0,512780.0
+ACC-00134,Câmara Alves e Filhos (ficticia),Sudeste,Agro,5238,2201860488.0,26250098.0
+ACC-00135,Guerra Farias Ltda. (ficticia),Sudeste,Financeiro,80,27334529.0,453101.0
+ACC-00136,Vargas Ltda. (ficticia),Nordeste,Logistica,280,113680179.0,1425442.0
+ACC-00137,Ramos (ficticia),Sul,Financeiro,61,9551495.0,174610.0
+ACC-00138,Rocha (ficticia),Nordeste,Educacao,235,50689820.0,452607.0
+ACC-00139,da Luz S.A. (ficticia),Sul,Saude,1393,471494883.0,8462754.0
+ACC-00140,Andrade (ficticia),Nordeste,Educacao,43,15897441.0,146403.0
+ACC-00141,Peixoto - ME (ficticia),Sul,Saude,204,78734584.0,1194560.0
+ACC-00142,Gomes - EI (ficticia),Sul,Saude,100,22709103.0,370619.0
+ACC-00143,da Cunha Aparecida e Filhos (ficticia),Sudeste,Educacao,1816,710545887.0,5559585.0
+ACC-00144,Fonseca Lopes S/A (ficticia),Sul,Logistica,218,95959441.0,1191123.0
+ACC-00145,Silveira Ltda. (ficticia),Sul,Financeiro,116,37742691.0,930411.0
+ACC-00146,Rios (ficticia),Sul,Varejo,29,9740058.0,104819.0
+ACC-00147,Duarte (ficticia),Centro-Oeste,Agro,210,88791421.0,1258588.0
+ACC-00148,Correia Leão e Filhos (ficticia),Sudeste,Tecnologia,39,8597160.0,168478.0
+ACC-00149,Pimenta Nunes Ltda. (ficticia),Sudeste,Saude,277,115127885.0,2279942.0
+ACC-00150,da Rosa Ltda. (ficticia),Sudeste,Financeiro,9485,1515844194.0,28554839.0
+ACC-00151,Lopes Viana - EI (ficticia),Centro-Oeste,Educacao,12330,2073474780.0,27887621.0
+ACC-00152,Moraes Melo e Filhos (ficticia),Centro-Oeste,Varejo,28,4624859.0,71776.0
+ACC-00153,Ribeiro Barros Ltda. (ficticia),Sul,Industria,236,76915922.0,968909.0
+ACC-00154,Borges (ficticia),Sul,Varejo,2247,523960974.0,8126738.0
+ACC-00155,Rocha das Neves S.A. (ficticia),Norte,Tecnologia,160,55730767.0,829677.0
+ACC-00156,Casa Grande Alves S/A (ficticia),Centro-Oeste,Educacao,248,38374113.0,312694.0
+ACC-00157,Melo Pimenta S/A (ficticia),Sudeste,Tecnologia,80,23429903.0,495936.0
+ACC-00158,Leão (ficticia),Sul,Varejo,14,5154421.0,67750.0
+ACC-00159,Silva Sampaio - ME (ficticia),Sudeste,Varejo,26,4374438.0,49395.0
+ACC-00160,Guerra (ficticia),Nordeste,Agro,239,41119284.0,656867.0
+ACC-00161,Casa Grande Rezende e Filhos (ficticia),Sudeste,Educacao,23,6078240.0,55968.0
+ACC-00162,Sampaio Moreira - ME (ficticia),Sudeste,Tecnologia,101,40989620.0,999693.0
+ACC-00163,Marques S.A. (ficticia),Sudeste,Agro,195,81203325.0,1457338.0
+ACC-00164,Machado (ficticia),Sudeste,Educacao,40,11121168.0,107965.0
+ACC-00165,Porto da Mota - EI (ficticia),Sudeste,Varejo,2094,682517365.0,7353067.0
+ACC-00166,da Mota Macedo S/A (ficticia),Sudeste,Logistica,24,9850263.0,170351.0
+ACC-00167,da Costa (ficticia),Sudeste,Industria,144,28284344.0,512667.0
+ACC-00168,Farias (ficticia),Sudeste,Tecnologia,44,16666394.0,414510.0
+ACC-00169,Carvalho S.A. (ficticia),Sudeste,Varejo,719,239210203.0,3203740.0
+ACC-00170,Gomes Sales S.A. (ficticia),Sudeste,Financeiro,20,8529225.0,134527.0
+ACC-00171,Azevedo Leão - ME (ficticia),Sudeste,Tecnologia,8,1540499.0,23240.0
+ACC-00172,Costela - ME (ficticia),Nordeste,Logistica,211,60365779.0,722836.0
+ACC-00173,Teixeira - EI (ficticia),Sudeste,Saude,721,142197761.0,2591169.0
+ACC-00174,Mendes (ficticia),Sudeste,Agro,19,6310333.0,78501.0
+ACC-00175,Fogaça Ltda. (ficticia),Sudeste,Tecnologia,104,24437290.0,509067.0
+ACC-00176,Mendonça Câmara Ltda. (ficticia),Norte,Logistica,151,67245388.0,746816.0
+ACC-00177,Mendonça (ficticia),Sudeste,Tecnologia,242,36861191.0,623461.0
+ACC-00178,Gomes Ltda. (ficticia),Sul,Educacao,37,6350038.0,48365.0
+ACC-00179,Silveira (ficticia),Sudeste,Logistica,772,280119959.0,2908459.0
+ACC-00180,Martins Cardoso - EI (ficticia),Sul,Agro,18,7192940.0,81231.0
+ACC-00181,Gonçalves - EI (ficticia),Sudeste,Logistica,296,90927874.0,1087791.0
+ACC-00182,da Luz - ME (ficticia),Sudeste,Saude,55,9510260.0,159801.0
+ACC-00183,Teixeira (ficticia),Sul,Educacao,5,1841069.0,22985.0
+ACC-00184,Melo S/A (ficticia),Nordeste,Industria,47,9496336.0,164594.0
+ACC-00185,Ferreira S.A. (ficticia),Sul,Agro,176,62363848.0,1015715.0
+ACC-00186,Vasconcelos e Filhos (ficticia),Norte,Educacao,559,109165556.0,1106492.0
+ACC-00187,Costa Almeida - EI (ficticia),Nordeste,Varejo,51,13034716.0,152826.0
+ACC-00188,da Costa Cardoso - ME (ficticia),Sul,Financeiro,17,2941328.0,69583.0
+ACC-00189,Nunes S.A. (ficticia),Sul,Agro,174,56393195.0,967160.0
+ACC-00190,Cavalcante (ficticia),Sul,Agro,122,36650043.0,533431.0
+ACC-00191,Vasconcelos S.A. (ficticia),Sudeste,Agro,143,63963300.0,1022661.0
+ACC-00192,das Neves - EI (ficticia),Centro-Oeste,Logistica,5,1363154.0,19483.0
+ACC-00193,Gonçalves (ficticia),Sudeste,Tecnologia,713,177470853.0,3473230.0
+ACC-00194,Barbosa Pastor e Filhos (ficticia),Sudeste,Logistica,26,4905823.0,49727.0
+ACC-00195,Caldeira Sampaio Ltda. (ficticia),Sudeste,Educacao,147,57911449.0,728088.0
+ACC-00196,Vieira - EI (ficticia),Sudeste,Tecnologia,615,211441579.0,4072161.0
+ACC-00197,Ferreira - EI (ficticia),Sudeste,Industria,66,16666300.0,203796.0
+ACC-00198,Albuquerque (ficticia),Sul,Varejo,9,3137209.0,40313.0
+ACC-00199,Lopes Ltda. (ficticia),Sudeste,Saude,131,52321861.0,1023391.0
+ACC-00200,Santos (ficticia),Sudeste,Logistica,23,5963666.0,103193.0
+ACC-00201,Lopes Cavalcanti e Filhos (ficticia),Nordeste,Agro,290,63858256.0,1225464.0
+ACC-00202,Borges da Mota - ME (ficticia),Centro-Oeste,Agro,10,2885040.0,40208.0
+ACC-00203,Sá Martins - EI (ficticia),Nordeste,Industria,702,274045193.0,3494084.0
+ACC-00204,Fernandes (ficticia),Sudeste,Tecnologia,1470,534227831.0,8692389.0
+ACC-00205,Monteiro Ltda. (ficticia),Sul,Logistica,77,13668583.0,219590.0
+ACC-00206,Mendonça Cunha Ltda. (ficticia),Sul,Educacao,70,15451340.0,150063.0
+ACC-00207,Peixoto (ficticia),Centro-Oeste,Saude,1019,194914194.0,3852409.0
+ACC-00208,Moreira S.A. (ficticia),Norte,Agro,171,48663256.0,545663.0
+ACC-00209,da Costa e Filhos (ficticia),Centro-Oeste,Logistica,5,916780.0,10900.0
+ACC-00210,Sales Melo e Filhos (ficticia),Sul,Agro,15,2532632.0,37986.0
+ACC-00211,Borges Ltda. (ficticia),Centro-Oeste,Industria,125,45695412.0,480445.0
+ACC-00212,Guerra Sales S.A. (ficticia),Nordeste,Saude,43,15020390.0,318418.0
+ACC-00213,Melo (ficticia),Sudeste,Varejo,11,2938497.0,38132.0
+ACC-00214,Lima (ficticia),Sudeste,Tecnologia,24,9154810.0,172932.0
+ACC-00215,da Mata (ficticia),Sudeste,Saude,8,3192921.0,67882.0
+ACC-00216,Campos Silveira S.A. (ficticia),Sudeste,Saude,93,15710505.0,252641.0
+ACC-00217,Correia Cunha e Filhos (ficticia),Centro-Oeste,Industria,59,24528490.0,326000.0
+ACC-00218,Brito (ficticia),Sudeste,Agro,26,5875847.0,71802.0
+ACC-00219,da Rocha da Conceição Ltda. (ficticia),Sudeste,Educacao,20,4639300.0,46870.0
+ACC-00220,da Rosa Albuquerque e Filhos (ficticia),Nordeste,Logistica,64,16109503.0,242541.0
+ACC-00221,da Mota Aparecida S/A (ficticia),Sudeste,Financeiro,20,7806889.0,113773.0
+ACC-00222,Porto Sá - ME (ficticia),Nordeste,Financeiro,397,97806281.0,2091368.0
+ACC-00223,Albuquerque - EI (ficticia),Sudeste,Logistica,30,5999803.0,78428.0
+ACC-00224,da Cunha - ME (ficticia),Sudeste,Varejo,162,27947001.0,307860.0
+ACC-00225,Azevedo - ME (ficticia),Sudeste,Varejo,949,182999315.0,2566647.0
+ACC-00226,Barbosa (ficticia),Norte,Logistica,285,123929438.0,1325159.0
+ACC-00227,Cassiano S.A. (ficticia),Sudeste,Agro,82,31071878.0,474317.0
+ACC-00228,Barros (ficticia),Norte,Industria,49,21469645.0,261381.0
+ACC-00229,Campos Novais - ME (ficticia),Centro-Oeste,Tecnologia,162,37022346.0,752407.0
+ACC-00230,Vasconcelos Moreira - ME (ficticia),Nordeste,Tecnologia,710,135410153.0,2285110.0
+ACC-00231,das Neves (ficticia),Sul,Financeiro,304,126889449.0,2788797.0
+ACC-00232,Pimenta e Filhos (ficticia),Sudeste,Tecnologia,418,186235621.0,3293181.0
+ACC-00233,Teixeira S.A. (ficticia),Sul,Educacao,97,28151510.0,229929.0
+ACC-00234,da Luz Ribeiro S/A (ficticia),Sudeste,Agro,41,12616057.0,225954.0
+ACC-00235,da Costa Cavalcanti - EI (ficticia),Sul,Educacao,185,34872571.0,377433.0
+ACC-00236,Castro S/A (ficticia),Sul,Saude,246,68827230.0,832712.0
+ACC-00237,da Rocha (ficticia),Sul,Saude,34,6752063.0,93058.0
+ACC-00238,da Conceição Ltda. (ficticia),Centro-Oeste,Financeiro,928,374707944.0,7898906.0
+ACC-00239,da Luz Viana e Filhos (ficticia),Nordeste,Financeiro,114,38113447.0,806082.0
+ACC-00240,Lima Camargo - EI (ficticia),Sudeste,Saude,168,58400137.0,1024390.0
+ACC-00241,Ramos Cassiano Ltda. (ficticia),Sul,Varejo,655,114210291.0,1593389.0
+ACC-00242,Barbosa Araújo S.A. (ficticia),Norte,Logistica,48,16100761.0,268092.0
+ACC-00243,Martins e Filhos (ficticia),Sul,Financeiro,135,39809265.0,862444.0
+ACC-00244,Peixoto S/A (ficticia),Sudeste,Varejo,58,11450600.0,134476.0
+ACC-00245,Sousa (ficticia),Sul,Educacao,63,23326375.0,314786.0
+ACC-00246,Pereira (ficticia),Sudeste,Tecnologia,24,5897634.0,106571.0
+ACC-00247,da Conceição e Filhos (ficticia),Sul,Financeiro,50,21680773.0,402009.0
+ACC-00248,Teixeira e Filhos (ficticia),Sudeste,Saude,191,57200616.0,943108.0
+ACC-00249,Moreira (ficticia),Sudeste,Industria,864,185365434.0,2030653.0
+ACC-00250,Pacheco Lopes e Filhos (ficticia),Norte,Agro,89,20979482.0,240582.0
+ACC-00251,Castro Ltda. (ficticia),Sudeste,Educacao,30,11374711.0,112310.0
+ACC-00252,Sales (ficticia),Sudeste,Financeiro,122,20991262.0,474267.0
+ACC-00253,Marques S/A (ficticia),Sudeste,Tecnologia,162,43443720.0,824235.0
+ACC-00254,Moraes (ficticia),Nordeste,Varejo,22,3599002.0,38862.0
+ACC-00255,Ribeiro - EI (ficticia),Sudeste,Saude,88,21858298.0,287628.0
+ACC-00256,Correia - EI (ficticia),Centro-Oeste,Agro,48,17405853.0,310551.0
+ACC-00257,Costela Ltda. (ficticia),Sudeste,Logistica,37,12029094.0,184347.0
+ACC-00258,da Paz Macedo e Filhos (ficticia),Sudeste,Industria,15,5496301.0,66146.0
+ACC-00259,Pires - EI (ficticia),Sudeste,Logistica,224,43530528.0,422495.0
+ACC-00260,Santos Castro Ltda. (ficticia),Nordeste,Saude,18,4929985.0,81434.0
+ACC-00261,Novaes - ME (ficticia),Sudeste,Varejo,165,59685874.0,742396.0
+ACC-00262,Câmara S/A (ficticia),Sul,Educacao,80,28220846.0,328454.0
+ACC-00263,Monteiro Silva Ltda. (ficticia),Nordeste,Agro,268,55658039.0,863967.0
+ACC-00264,Marques Novaes S.A. (ficticia),Sudeste,Industria,50,17853599.0,264559.0
+ACC-00265,Correia (ficticia),Sudeste,Financeiro,913,215775510.0,4316661.0
+ACC-00266,Azevedo da Mota - ME (ficticia),Sul,Educacao,478,208590911.0,1914834.0
+ACC-00267,Viana (ficticia),Sudeste,Educacao,16,6835246.0,82421.0
+ACC-00268,Oliveira Gomes S.A. (ficticia),Sudeste,Financeiro,28,5353093.0,109824.0
+ACC-00269,Gomes (ficticia),Norte,Industria,15,5120751.0,72816.0
+ACC-00270,Monteiro Andrade S.A. (ficticia),Sudeste,Saude,177,26825135.0,556570.0
+ACC-00271,Jesus Rezende S.A. (ficticia),Nordeste,Agro,5,1466173.0,28114.0
+ACC-00272,Melo Ltda. (ficticia),Nordeste,Tecnologia,29,10024999.0,240675.0
+ACC-00273,Rezende (ficticia),Norte,Saude,566,243480059.0,4827823.0
+ACC-00274,Farias e Filhos (ficticia),Norte,Financeiro,232,95821324.0,1944709.0
+ACC-00275,Dias (ficticia),Sudeste,Saude,122,49448786.0,665523.0
+ACC-00276,Pinto S/A (ficticia),Sudeste,Agro,32,11023539.0,117144.0
+ACC-00277,Pires Rodrigues Ltda. (ficticia),Sul,Industria,57,11550963.0,214540.0
+ACC-00278,Souza Borges - ME (ficticia),Nordeste,Tecnologia,502,135665487.0,3672361.0
+ACC-00279,Macedo S.A. (ficticia),Nordeste,Varejo,42,9585894.0,132545.0
+ACC-00280,Duarte S/A (ficticia),Sudeste,Varejo,474,108292858.0,1093907.0
+ACC-00281,da Cruz Moura - ME (ficticia),Sudeste,Saude,211,57312872.0,1169852.0
+ACC-00282,Cavalcante Cavalcanti S/A (ficticia),Sul,Tecnologia,202,69005906.0,1333957.0
+ACC-00283,Monteiro Pacheco S.A. (ficticia),Sudeste,Educacao,90,24727832.0,255098.0
+ACC-00284,Martins Porto Ltda. (ficticia),Sudeste,Industria,130,49212525.0,780625.0
+ACC-00285,Martins Ltda. (ficticia),Sudeste,Educacao,426,73881528.0,571775.0
+ACC-00286,Barbosa Macedo Ltda. (ficticia),Sul,Saude,125,24920143.0,396834.0
+ACC-00287,Costa (ficticia),Sudeste,Agro,459,81372664.0,1446662.0
+ACC-00288,da Costa - ME (ficticia),Sudeste,Agro,79,25214695.0,417427.0
+ACC-00289,Nunes e Filhos (ficticia),Norte,Logistica,47,11907857.0,208416.0
+ACC-00290,Pereira Fogaça S.A. (ficticia),Sul,Logistica,38,9968854.0,130424.0
+ACC-00291,Pinto da Cunha e Filhos (ficticia),Sudeste,Tecnologia,497,176345096.0,3790570.0
+ACC-00292,Pires Brito e Filhos (ficticia),Sudeste,Saude,175,78374456.0,1004034.0
+ACC-00293,das Neves - ME (ficticia),Sul,Logistica,72,22289766.0,255326.0
+ACC-00294,Pacheco Ltda. (ficticia),Sudeste,Tecnologia,59,9420246.0,211466.0
+ACC-00295,Borges da Rocha Ltda. (ficticia),Sudeste,Varejo,51,14480548.0,212573.0
+ACC-00296,Cavalcanti (ficticia),Sul,Varejo,72,13826928.0,139458.0
+ACC-00297,Cardoso Viana - EI (ficticia),Sul,Educacao,1052,232566913.0,3153580.0
+ACC-00298,Sá Câmara e Filhos (ficticia),Sul,Financeiro,108,18175027.0,435158.0
+ACC-00299,Marques Ltda. (ficticia),Norte,Logistica,1398,442823769.0,5420057.0
+ACC-00300,Melo Alves - EI (ficticia),Sudeste,Educacao,173,62088406.0,573653.0
+ACC-00301,Ramos Azevedo e Filhos (ficticia),Centro-Oeste,Industria,19,7691243.0,129737.0
+ACC-00302,Aparecida Andrade Ltda. (ficticia),Centro-Oeste,Saude,10417,2776398369.0,41145123.0
+ACC-00303,da Costa - EI (ficticia),Sudeste,Educacao,15,2666088.0,22795.0
+ACC-00304,Gomes Marques Ltda. (ficticia),Nordeste,Varejo,18,7417550.0,102987.0
+ACC-00305,Leão Rezende S/A (ficticia),Sul,Agro,337,71668687.0,948083.0
+ACC-00306,Sales Ltda. (ficticia),Nordeste,Industria,345,151325027.0,2950255.0
+ACC-00307,Macedo Macedo S.A. (ficticia),Nordeste,Industria,93,25016034.0,335078.0
+ACC-00308,Araújo (ficticia),Sudeste,Educacao,37,8973487.0,115863.0
+ACC-00309,Campos Marques S/A (ficticia),Centro-Oeste,Agro,65,24601765.0,303294.0
+ACC-00310,Ramos Porto - EI (ficticia),Norte,Industria,62,23087294.0,357387.0
+ACC-00311,Aragão Ltda. (ficticia),Centro-Oeste,Financeiro,204,39927578.0,722455.0
+ACC-00312,Azevedo Teixeira - EI (ficticia),Sul,Educacao,492,111781429.0,1502231.0
+ACC-00313,Pastor Cunha S.A. (ficticia),Sudeste,Saude,194,71747344.0,928094.0
+ACC-00314,Vasconcelos (ficticia),Sul,Varejo,114,35018899.0,312900.0
+ACC-00315,Viana Peixoto S/A (ficticia),Sudeste,Saude,139,21231199.0,323663.0
+ACC-00316,Nogueira da Cunha S.A. (ficticia),Norte,Agro,232,80686190.0,1233685.0
+ACC-00317,Ribeiro S/A (ficticia),Centro-Oeste,Financeiro,80,24857714.0,485370.0
+ACC-00318,Albuquerque Fogaça S.A. (ficticia),Nordeste,Saude,229,41702029.0,543131.0
+ACC-00319,da Luz Aragão S.A. (ficticia),Sudeste,Educacao,20,4603948.0,44659.0
+ACC-00320,Souza S/A (ficticia),Sul,Industria,59,14159551.0,158949.0
+ACC-00321,Machado - EI (ficticia),Norte,Logistica,15,4737156.0,45129.0
+ACC-00322,Pimenta Aparecida e Filhos (ficticia),Centro-Oeste,Logistica,20,6869443.0,119297.0
+ACC-00323,Mendonça e Filhos (ficticia),Sul,Agro,367,84897565.0,1414381.0
+ACC-00324,Duarte - EI (ficticia),Sul,Varejo,31,6317997.0,53783.0
+ACC-00325,Azevedo Cardoso Ltda. (ficticia),Centro-Oeste,Logistica,43,18432487.0,258388.0
+ACC-00326,Garcia (ficticia),Sudeste,Educacao,288,76364313.0,941583.0
+ACC-00327,Rezende e Filhos (ficticia),Sudeste,Educacao,162,26909647.0,339967.0
+ACC-00328,Lopes Machado S.A. (ficticia),Centro-Oeste,Logistica,18,7932171.0,115702.0
+ACC-00329,Dias - ME (ficticia),Sul,Industria,343,88062972.0,1266930.0
+ACC-00330,Freitas (ficticia),Centro-Oeste,Tecnologia,354,135104178.0,2405566.0
+ACC-00331,Rodrigues Melo S/A (ficticia),Sudeste,Logistica,24,8724076.0,134710.0
+ACC-00332,Barros S/A (ficticia),Sudeste,Varejo,60,25973284.0,360553.0
+ACC-00333,Cardoso (ficticia),Nordeste,Logistica,68,12307176.0,171552.0
+ACC-00334,Jesus Ltda. (ficticia),Sudeste,Logistica,292,44881038.0,707382.0
+ACC-00335,da Paz - EI (ficticia),Nordeste,Industria,339,109018376.0,1518254.0
+ACC-00336,Oliveira - EI (ficticia),Nordeste,Agro,28,5425852.0,70447.0
+ACC-00337,Cassiano Ribeiro - ME (ficticia),Nordeste,Educacao,10,2255099.0,25455.0
+ACC-00338,Caldeira Ferreira - EI (ficticia),Norte,Tecnologia,131,24974738.0,491646.0
+ACC-00339,Lima Novais - EI (ficticia),Sudeste,Educacao,373,105210945.0,1319163.0
+ACC-00340,da Mata Sampaio Ltda. (ficticia),Sul,Financeiro,243,59826490.0,957222.0
+ACC-00341,Cirino S.A. (ficticia),Sudeste,Agro,487,214440187.0,2880570.0
+ACC-00342,Sousa Porto S/A (ficticia),Sudeste,Educacao,8,1473331.0,16326.0
+ACC-00343,Souza - EI (ficticia),Sudeste,Varejo,140,61026194.0,823868.0
+ACC-00344,Garcia Leão - ME (ficticia),Sudeste,Tecnologia,80,31655174.0,628519.0
+ACC-00345,Aragão S.A. (ficticia),Nordeste,Industria,99,22354646.0,319854.0
+ACC-00346,Sá Pinto S/A (ficticia),Sudeste,Agro,58,18831046.0,354240.0
+ACC-00347,da Mata - ME (ficticia),Sudeste,Varejo,457,176957838.0,2627401.0
+ACC-00348,Ferreira - ME (ficticia),Nordeste,Tecnologia,127,23216975.0,535735.0
+ACC-00349,da Paz e Filhos (ficticia),Centro-Oeste,Logistica,12,5280520.0,83957.0
+ACC-00350,Gonçalves Peixoto S/A (ficticia),Sudeste,Industria,7,1986135.0,34660.0
+ACC-00351,Vargas Carvalho Ltda. (ficticia),Sudeste,Educacao,152,68295244.0,629083.0
+ACC-00352,Abreu - ME (ficticia),Sudeste,Educacao,1898,462290362.0,4000321.0
+ACC-00353,Garcia Nascimento e Filhos (ficticia),Sudeste,Agro,91,33360435.0,370453.0
+ACC-00354,Montenegro Novais e Filhos (ficticia),Nordeste,Tecnologia,17,6003411.0,162675.0
+ACC-00355,Lopes S/A (ficticia),Sudeste,Saude,47,11716954.0,188928.0
+ACC-00356,Guerra S/A (ficticia),Sudeste,Saude,686,234710553.0,2778739.0
+ACC-00357,Lopes Pastor - ME (ficticia),Sudeste,Logistica,139,37064452.0,412040.0
+ACC-00358,Gonçalves Ltda. (ficticia),Sudeste,Tecnologia,2364,764055134.0,16400292.0
+ACC-00359,Barbosa Moraes e Filhos (ficticia),Sul,Tecnologia,66,15094597.0,322258.0
+ACC-00360,Moura - EI (ficticia),Centro-Oeste,Logistica,227,74025021.0,1206511.0
+ACC-00361,Vasconcelos Ferreira Ltda. (ficticia),Sudeste,Financeiro,451,191947753.0,4129504.0
+ACC-00362,da Costa Caldeira S.A. (ficticia),Sudeste,Tecnologia,55,11270235.0,238212.0
+ACC-00363,Pereira Cassiano e Filhos (ficticia),Sudeste,Logistica,79,21876019.0,301950.0
+ACC-00364,Cavalcanti e Filhos (ficticia),Centro-Oeste,Financeiro,38,7299381.0,138153.0
+ACC-00365,Rodrigues (ficticia),Nordeste,Varejo,18,5316888.0,59360.0
+ACC-00366,Vieira (ficticia),Sudeste,Logistica,152,54022168.0,878029.0
+ACC-00367,Fogaça - EI (ficticia),Nordeste,Varejo,96,37321370.0,322285.0
+ACC-00368,Freitas Ltda. (ficticia),Sudeste,Agro,39,12468110.0,186496.0
+ACC-00369,Ramos S/A (ficticia),Sul,Financeiro,105,40166060.0,720671.0
+ACC-00370,Duarte Pereira - ME (ficticia),Sul,Logistica,317,57289803.0,890049.0
+ACC-00371,Araújo Machado S/A (ficticia),Sul,Tecnologia,82,23101120.0,565353.0
+ACC-00372,Silva (ficticia),Sudeste,Educacao,5,2041573.0,20513.0
+ACC-00373,Montenegro e Filhos (ficticia),Sudeste,Industria,363,142162470.0,2173739.0
+ACC-00374,Aparecida da Cruz e Filhos (ficticia),Centro-Oeste,Financeiro,131,31020796.0,734845.0
+ACC-00375,Fonseca Freitas Ltda. (ficticia),Sudeste,Industria,12,4541305.0,67689.0
+ACC-00376,Vieira e Filhos (ficticia),Nordeste,Logistica,128,33606617.0,533883.0
+ACC-00377,Farias Barros - EI (ficticia),Sul,Financeiro,293,105014448.0,1992118.0
+ACC-00378,Ferreira das Neves e Filhos (ficticia),Sudeste,Tecnologia,92,33973721.0,783713.0
+ACC-00379,Ramos e Filhos (ficticia),Sudeste,Logistica,69,14859080.0,165916.0
+ACC-00380,Cunha Fernandes - ME (ficticia),Nordeste,Educacao,5,1570966.0,19983.0
+ACC-00381,Câmara Carvalho S.A. (ficticia),Sul,Varejo,636,119104454.0,1378903.0
+ACC-00382,da Rocha S/A (ficticia),Centro-Oeste,Saude,10,4146443.0,83786.0
+ACC-00383,Ribeiro Ltda. (ficticia),Sudeste,Saude,69,11421997.0,214017.0
+ACC-00384,Peixoto Garcia S.A. (ficticia),Norte,Tecnologia,291,105082839.0,2176031.0
+ACC-00385,Cirino Sales - EI (ficticia),Sudeste,Agro,31,4736369.0,84563.0
+ACC-00386,Silveira Macedo S/A (ficticia),Nordeste,Saude,757,222035725.0,2760876.0
+ACC-00387,Macedo Pimenta Ltda. (ficticia),Nordeste,Educacao,225,93216757.0,1139370.0
+ACC-00388,da Conceição (ficticia),Sudeste,Saude,200,34104696.0,599975.0
+ACC-00389,das Neves Viana - ME (ficticia),Nordeste,Industria,28,9475872.0,134608.0
+ACC-00390,Freitas Rocha - EI (ficticia),Nordeste,Tecnologia,2439,1021887058.0,16607485.0
+ACC-00391,Pereira Carvalho Ltda. (ficticia),Nordeste,Logistica,233,56933806.0,665752.0
+ACC-00392,Ramos - ME (ficticia),Sudeste,Financeiro,10,3836909.0,90437.0
+ACC-00393,Silva - EI (ficticia),Centro-Oeste,Industria,171,64014379.0,703590.0
+ACC-00394,da Paz S/A (ficticia),Nordeste,Agro,98,33459620.0,618953.0
+ACC-00395,da Mata Machado - EI (ficticia),Sul,Educacao,15,2843923.0,31086.0
+ACC-00396,Lopes Borges S.A. (ficticia),Sudeste,Agro,35,15271756.0,162647.0
+ACC-00397,Leão S/A (ficticia),Sul,Varejo,24,10242571.0,115387.0
+ACC-00398,Dias S/A (ficticia),Sudeste,Logistica,16,4433161.0,64894.0
+ACC-00399,Carvalho Andrade Ltda. (ficticia),Sudeste,Tecnologia,110,26726927.0,461314.0
+ACC-00400,Teixeira Santos - ME (ficticia),Sudeste,Logistica,490,159706263.0,2349870.0
+ACC-00401,Novaes Siqueira - EI (ficticia),Sul,Logistica,163,60144965.0,596580.0
+ACC-00402,Monteiro - EI (ficticia),Norte,Agro,17,5672714.0,93570.0
+ACC-00403,Silva Casa Grande Ltda. (ficticia),Sudeste,Varejo,157,56892119.0,545003.0
+ACC-00404,Moura Ltda. (ficticia),Nordeste,Financeiro,973,194686486.0,4436740.0
+ACC-00405,Porto - ME (ficticia),Sul,Tecnologia,274,62714461.0,1417780.0
+ACC-00406,Fogaça S/A (ficticia),Sudeste,Varejo,97,29088651.0,321353.0
+ACC-00407,Vargas - EI (ficticia),Sudeste,Tecnologia,51,11144588.0,170009.0
+ACC-00408,Vasconcelos Rodrigues - ME (ficticia),Sul,Agro,315,81645779.0,988783.0
+ACC-00409,Carvalho Azevedo e Filhos (ficticia),Nordeste,Logistica,1268,275605625.0,4649032.0
+ACC-00410,Vieira S.A. (ficticia),Sudeste,Educacao,8,1486562.0,11420.0
+ACC-00411,Dias Ltda. (ficticia),Norte,Varejo,25,10905596.0,128126.0
+ACC-00412,Sá e Filhos (ficticia),Sudeste,Educacao,5,879578.0,8509.0
+ACC-00413,da Paz Fogaça S/A (ficticia),Sudeste,Industria,9,2602602.0,38884.0
+ACC-00414,Freitas - ME (ficticia),Sul,Industria,224,43718061.0,468447.0
+ACC-00415,Nogueira da Rocha Ltda. (ficticia),Norte,Varejo,130,56588620.0,743155.0
+ACC-00416,Barros Ltda. (ficticia),Sul,Tecnologia,2149,454638812.0,9088084.0
+ACC-00417,Barbosa e Filhos (ficticia),Sul,Varejo,30,12791470.0,155317.0
+ACC-00418,Alves Casa Grande - EI (ficticia),Sudeste,Tecnologia,214,69385474.0,1577057.0
+ACC-00419,Azevedo da Costa e Filhos (ficticia),Sul,Varejo,53,14866228.0,150220.0
+ACC-00420,Nunes (ficticia),Sudeste,Logistica,43,15489360.0,186279.0
+ACC-00421,Pereira S.A. (ficticia),Sudeste,Industria,55,10495845.0,120500.0
+ACC-00422,Oliveira S.A. (ficticia),Sudeste,Educacao,17,4623214.0,62077.0
+ACC-00423,Monteiro Moreira - ME (ficticia),Nordeste,Financeiro,36,14606808.0,337401.0
+ACC-00424,da Luz Ltda. (ficticia),Sul,Varejo,20,4290125.0,40619.0
+ACC-00425,Carvalho S/A (ficticia),Sul,Financeiro,76,17331803.0,242882.0
+ACC-00426,Novaes - EI (ficticia),Nordeste,Industria,65,11597143.0,204623.0
+ACC-00427,da Rosa (ficticia),Sudeste,Industria,236,93716078.0,1515640.0
+ACC-00428,Silva Santos e Filhos (ficticia),Nordeste,Financeiro,228,96952115.0,2454516.0
+ACC-00429,Vieira Fonseca - EI (ficticia),Sul,Saude,12,2131123.0,41680.0
+ACC-00430,Campos Costa S.A. (ficticia),Sudeste,Agro,55,8736458.0,105320.0
+ACC-00431,Vieira Monteiro S/A (ficticia),Nordeste,Financeiro,42,11919744.0,248348.0
+ACC-00432,Pimenta Borges S/A (ficticia),Sudeste,Agro,220,60191486.0,665044.0
+ACC-00433,Cardoso Ltda. (ficticia),Sudeste,Industria,53,18168175.0,231505.0
+ACC-00434,Machado - ME (ficticia),Sudeste,Educacao,15,4408580.0,41958.0
+ACC-00435,Vargas Cardoso - ME (ficticia),Centro-Oeste,Financeiro,125,25493095.0,413308.0
+ACC-00436,Campos - EI (ficticia),Nordeste,Industria,134,59253990.0,972463.0
+ACC-00437,da Rosa Cavalcante S.A. (ficticia),Sul,Varejo,5,1896075.0,23786.0
+ACC-00438,Ferreira Moreira Ltda. (ficticia),Sudeste,Saude,662,134273533.0,2622561.0
+ACC-00439,da Cunha S.A. (ficticia),Sul,Industria,1168,468378573.0,9008554.0
+ACC-00440,Pastor Pacheco S.A. (ficticia),Nordeste,Varejo,112,19832648.0,197839.0
+ACC-00441,Ribeiro Pinto e Filhos (ficticia),Centro-Oeste,Industria,106,41544964.0,502575.0
+ACC-00442,Ramos - EI (ficticia),Sul,Tecnologia,176,71094191.0,1905540.0
+ACC-00443,Vargas Oliveira - ME (ficticia),Sul,Financeiro,75,18508572.0,411233.0
+ACC-00444,Monteiro e Filhos (ficticia),Nordeste,Agro,65,22409015.0,430672.0
+ACC-00445,Rodrigues Guerra Ltda. (ficticia),Sudeste,Saude,241,63507171.0,918677.0
+ACC-00446,Castro - ME (ficticia),Centro-Oeste,Varejo,309,63228979.0,899332.0
+ACC-00447,Costela (ficticia),Nordeste,Tecnologia,209,90080325.0,2170154.0
+ACC-00448,Dias Silva Ltda. (ficticia),Nordeste,Agro,1895,290728410.0,4866382.0
+ACC-00449,Teixeira Freitas - EI (ficticia),Sudeste,Varejo,18,2959996.0,33808.0
+ACC-00450,Dias S.A. (ficticia),Sudeste,Logistica,25,6384234.0,103191.0
+ACC-00451,Casa Grande Brito S/A (ficticia),Nordeste,Industria,514,102181634.0,1850700.0
+ACC-00452,Duarte Oliveira e Filhos (ficticia),Nordeste,Tecnologia,48,8268486.0,160663.0
+ACC-00453,Monteiro Moraes - ME (ficticia),Sul,Tecnologia,340,85470960.0,2218369.0
+ACC-00454,Pacheco Fogaça S/A (ficticia),Sudeste,Saude,235,78065893.0,943052.0
+ACC-00455,da Paz - ME (ficticia),Centro-Oeste,Financeiro,61,21238941.0,313746.0
+ACC-00456,Caldeira - ME (ficticia),Sudeste,Agro,56,10980311.0,157550.0
+ACC-00457,da Luz Siqueira Ltda. (ficticia),Norte,Agro,23,4827756.0,58114.0
+ACC-00458,Fonseca Novaes Ltda. (ficticia),Sudeste,Tecnologia,57,13822843.0,288381.0
+ACC-00459,Cardoso S/A (ficticia),Sul,Logistica,152,31230584.0,388576.0
+ACC-00460,Costa Pereira - EI (ficticia),Sul,Agro,83,19008680.0,296121.0
+ACC-00461,Aparecida S/A (ficticia),Centro-Oeste,Tecnologia,6,1054273.0,22690.0
+ACC-00462,Silva Farias - ME (ficticia),Sudeste,Logistica,223,98050493.0,1670244.0
+ACC-00463,Duarte Pimenta Ltda. (ficticia),Sul,Financeiro,125,21710814.0,477798.0
+ACC-00464,Gonçalves Pimenta e Filhos (ficticia),Sudeste,Saude,104,19352794.0,256647.0
+ACC-00465,Leão - EI (ficticia),Sudeste,Logistica,232,40254449.0,446243.0
+ACC-00466,Silveira Aragão - EI (ficticia),Sudeste,Financeiro,246,60497512.0,1397246.0
+ACC-00467,Andrade Oliveira e Filhos (ficticia),Sudeste,Educacao,10,4069873.0,53430.0
+ACC-00468,Correia S/A (ficticia),Nordeste,Tecnologia,260,71326507.0,1576884.0
+ACC-00469,Jesus Montenegro - EI (ficticia),Sul,Tecnologia,1026,395752505.0,10206343.0
+ACC-00470,Santos S.A. (ficticia),Sudeste,Agro,341,109667977.0,1321477.0
+ACC-00471,Novais Duarte e Filhos (ficticia),Sul,Logistica,54,8728277.0,105919.0
+ACC-00472,Marques Nascimento Ltda. (ficticia),Norte,Financeiro,8,3352875.0,77832.0
+ACC-00473,da Mota Novais Ltda. (ficticia),Sudeste,Agro,51,20780992.0,400085.0
+ACC-00474,da Rosa Vargas Ltda. (ficticia),Centro-Oeste,Agro,39,14906162.0,254287.0
+ACC-00475,Sales Santos - ME (ficticia),Sul,Agro,131,27957647.0,479991.0
+ACC-00476,Oliveira e Filhos (ficticia),Sudeste,Saude,488,82806324.0,1287101.0
+ACC-00477,da Rocha Aparecida Ltda. (ficticia),Sul,Varejo,410,82869695.0,815871.0
+ACC-00478,Nascimento da Mata - EI (ficticia),Sul,Industria,18,4179478.0,62885.0
+ACC-00479,da Cruz Aragão e Filhos (ficticia),Sudeste,Varejo,144,32051726.0,372183.0
+ACC-00480,Porto da Conceição S/A (ficticia),Sul,Educacao,816,206672156.0,1855825.0
+ACC-00481,Abreu Novaes S.A. (ficticia),Centro-Oeste,Industria,41,14485652.0,205487.0
+ACC-00482,Sá da Paz Ltda. (ficticia),Sudeste,Varejo,1640,356094856.0,5408951.0
+ACC-00483,Vargas S/A (ficticia),Sudeste,Financeiro,577,159910957.0,2835205.0
+ACC-00484,Nascimento Sousa e Filhos (ficticia),Norte,Logistica,32,10411077.0,182666.0
+ACC-00485,Cavalcanti - ME (ficticia),Nordeste,Financeiro,143,34254617.0,493160.0
+ACC-00486,Andrade Gonçalves - ME (ficticia),Sudeste,Financeiro,322,66495584.0,1094619.0
+ACC-00487,Souza da Rocha S/A (ficticia),Sudeste,Educacao,347,122916674.0,1410963.0
+ACC-00488,da Rosa - EI (ficticia),Sul,Varejo,72,23393312.0,333947.0
+ACC-00489,Farias Ltda. (ficticia),Sudeste,Agro,26,10970907.0,165286.0
+ACC-00490,Camargo Farias S.A. (ficticia),Sudeste,Tecnologia,300,87370279.0,2082676.0
+ACC-00491,Albuquerque Sousa Ltda. (ficticia),Nordeste,Educacao,504,174550518.0,1528533.0
+ACC-00492,Cavalcanti Pimenta e Filhos (ficticia),Sudeste,Educacao,463,121076689.0,1243662.0
+ACC-00493,Abreu da Luz - ME (ficticia),Nordeste,Tecnologia,214,62416504.0,1011752.0
+ACC-00494,Machado Sá Ltda. (ficticia),Sul,Logistica,250,41554648.0,438928.0
+ACC-00495,da Luz e Filhos (ficticia),Sul,Agro,29,5596050.0,67842.0
+ACC-00496,Araújo Rios S/A (ficticia),Norte,Saude,22,5368533.0,86032.0
+ACC-00497,Guerra Rodrigues - EI (ficticia),Sudeste,Saude,5,1484366.0,18438.0
+ACC-00498,Porto Ltda. (ficticia),Sudeste,Logistica,210,58528603.0,555309.0
+ACC-00499,Câmara Carvalho - ME (ficticia),Sudeste,Varejo,134,55958657.0,684007.0
+ACC-00500,Marques Souza - EI (ficticia),Nordeste,Educacao,205,49943674.0,525458.0
+ACC-00501,Teixeira da Cruz e Filhos (ficticia),Centro-Oeste,Varejo,60,14367641.0,195980.0
+ACC-00502,Moura - ME (ficticia),Sul,Saude,141,35647599.0,538513.0
+ACC-00503,Araújo - EI (ficticia),Sul,Industria,535,116253579.0,1441627.0
+ACC-00504,Oliveira Nascimento S.A. (ficticia),Sudeste,Tecnologia,9,2339797.0,35497.0
+ACC-00505,Duarte Moreira - ME (ficticia),Norte,Varejo,335,109939369.0,1009069.0
+ACC-00506,Rodrigues S.A. (ficticia),Sudeste,Tecnologia,18,5655325.0,94045.0
+ACC-00507,Novais - ME (ficticia),Nordeste,Financeiro,353,97520287.0,1924818.0
+ACC-00508,Souza S.A. (ficticia),Nordeste,Logistica,266,106186087.0,1621675.0
+ACC-00509,Aparecida - ME (ficticia),Sul,Industria,30,11501630.0,221499.0
+ACC-00510,Nogueira S/A (ficticia),Sudeste,Saude,55,8900194.0,121098.0
+ACC-00511,Vargas Carvalho e Filhos (ficticia),Nordeste,Varejo,470,72297666.0,664784.0
+ACC-00512,Rezende Ferreira S/A (ficticia),Nordeste,Tecnologia,141,54123959.0,1289074.0
+ACC-00513,Nascimento Gonçalves - EI (ficticia),Centro-Oeste,Agro,1530,683297662.0,10029782.0
+ACC-00514,Siqueira Câmara S/A (ficticia),Sudeste,Varejo,31,12575913.0,166917.0
+ACC-00515,da Rosa - ME (ficticia),Nordeste,Varejo,81,12385038.0,161746.0
+ACC-00516,Marques Ferreira S.A. (ficticia),Nordeste,Financeiro,5,2067713.0,47940.0
+ACC-00517,Andrade e Filhos (ficticia),Sudeste,Agro,27,6251848.0,113509.0
+ACC-00518,da Costa S.A. (ficticia),Sudeste,Saude,773,142167815.0,1724581.0
+ACC-00519,Brito - EI (ficticia),Sudeste,Agro,60,12262690.0,168335.0
+ACC-00520,da Cruz e Filhos (ficticia),Sudeste,Varejo,20,3380016.0,28693.0
+ACC-00521,Guerra - ME (ficticia),Sudeste,Industria,640,283755947.0,3843391.0
+ACC-00522,Nogueira Cunha S/A (ficticia),Sudeste,Tecnologia,119,33302670.0,691774.0
+ACC-00523,Montenegro da Rocha S.A. (ficticia),Sudeste,Saude,297,119307842.0,2544733.0
+ACC-00524,Jesus da Rosa Ltda. (ficticia),Centro-Oeste,Industria,13,3240490.0,48809.0
+ACC-00525,Novais - EI (ficticia),Sudeste,Industria,120,20837901.0,326266.0
+ACC-00526,Pires Rocha - ME (ficticia),Sudeste,Educacao,13,2412957.0,27668.0
+ACC-00527,Aragão (ficticia),Sudeste,Varejo,19,7557680.0,115896.0
+ACC-00528,da Rosa Garcia S.A. (ficticia),Sudeste,Industria,2010,696221378.0,9446114.0
+ACC-00529,da Rosa Santos S.A. (ficticia),Sudeste,Agro,343,125194115.0,1824428.0
+ACC-00530,Gomes da Cruz Ltda. (ficticia),Sul,Varejo,5,1262036.0,19365.0
+ACC-00531,Farias Ramos S/A (ficticia),Nordeste,Tecnologia,34,5566937.0,91686.0
+ACC-00532,Nascimento e Filhos (ficticia),Nordeste,Tecnologia,645,145954982.0,2367594.0
+ACC-00533,Aragão da Mata - ME (ficticia),Nordeste,Industria,292,106590621.0,1516809.0
+ACC-00534,Barbosa S.A. (ficticia),Sudeste,Agro,253,72665740.0,1092731.0
+ACC-00535,Mendes Costela Ltda. (ficticia),Sudeste,Logistica,354,142182271.0,1929057.0
+ACC-00536,Correia Sousa S/A (ficticia),Nordeste,Saude,340,125510455.0,1931018.0
+ACC-00537,Gonçalves da Costa - EI (ficticia),Sudeste,Logistica,779,214691951.0,3233127.0
+ACC-00538,Silveira - ME (ficticia),Sudeste,Educacao,36,15881310.0,130072.0
+ACC-00539,Sousa Casa Grande S/A (ficticia),Sudeste,Financeiro,49,19743194.0,342007.0
+ACC-00540,Costa Farias S.A. (ficticia),Sudeste,Industria,355,74644687.0,978981.0
+ACC-00541,Monteiro Novaes e Filhos (ficticia),Sudeste,Saude,32,9637377.0,142070.0
+ACC-00542,Siqueira Vieira Ltda. (ficticia),Sul,Agro,23,7471363.0,126200.0
+ACC-00543,Carvalho Silveira - EI (ficticia),Sudeste,Financeiro,5130,2119937465.0,29253897.0
+ACC-00544,Moura S/A (ficticia),Nordeste,Varejo,21,7372601.0,101752.0
+ACC-00545,Rios S/A (ficticia),Norte,Financeiro,31,6011784.0,137231.0
+ACC-00546,Jesus S.A. (ficticia),Nordeste,Educacao,21,8278365.0,106117.0
+ACC-00547,Azevedo Santos S.A. (ficticia),Sudeste,Industria,375,113728759.0,1906680.0
+ACC-00548,Cunha - EI (ficticia),Sul,Logistica,161,42868890.0,743954.0
+ACC-00549,Pinto e Filhos (ficticia),Nordeste,Varejo,36,13431636.0,196850.0
+ACC-00550,Nascimento - EI (ficticia),Sudeste,Industria,470,199019579.0,3249729.0
+ACC-00551,Moura e Filhos (ficticia),Sul,Industria,384,147012105.0,1932856.0
+ACC-00552,da Costa Correia - EI (ficticia),Sudeste,Saude,8,3509941.0,44687.0
+ACC-00553,Sampaio Câmara Ltda. (ficticia),Sudeste,Financeiro,21,3969419.0,66026.0
+ACC-00554,Borges - ME (ficticia),Sul,Saude,24,3887572.0,67874.0
+ACC-00555,Sampaio S.A. (ficticia),Sudeste,Financeiro,575,170870037.0,3048253.0
+ACC-00556,Monteiro - ME (ficticia),Sudeste,Industria,270,118016005.0,2074288.0
+ACC-00557,Cunha Sales - EI (ficticia),Nordeste,Logistica,16,2841339.0,31761.0
+ACC-00558,Cavalcanti Ltda. (ficticia),Sudeste,Industria,52,22624809.0,334252.0
+ACC-00559,Costela - EI (ficticia),Centro-Oeste,Varejo,180,33194985.0,336282.0
+ACC-00560,Sá Silva - ME (ficticia),Sudeste,Industria,6620,2897369077.0,38791232.0
+ACC-00561,da Rosa S.A. (ficticia),Sudeste,Financeiro,54,8500233.0,192656.0
+ACC-00562,Nunes Gomes e Filhos (ficticia),Sul,Agro,106,17294483.0,211557.0
+ACC-00563,Vieira Sales e Filhos (ficticia),Sudeste,Saude,189,83441351.0,1404213.0
+ACC-00564,Lopes S.A. (ficticia),Sudeste,Industria,146,59784847.0,683660.0
+ACC-00565,Fernandes - EI (ficticia),Sul,Logistica,134,46091759.0,714414.0
+ACC-00566,Fogaça Novaes - ME (ficticia),Nordeste,Educacao,21,3388684.0,28707.0
+ACC-00567,Garcia Silva e Filhos (ficticia),Sudeste,Industria,52,22011391.0,320489.0
+ACC-00568,Sousa Gomes Ltda. (ficticia),Sudeste,Logistica,71,24991263.0,366010.0
+ACC-00569,Borges Cirino - ME (ficticia),Nordeste,Varejo,318,114564146.0,1727850.0
+ACC-00570,Peixoto - EI (ficticia),Sul,Agro,59,15601020.0,168138.0
+ACC-00571,da Rocha - ME (ficticia),Sul,Logistica,34,13227058.0,156599.0
+ACC-00572,Silveira - EI (ficticia),Norte,Educacao,157,68643147.0,882822.0
+ACC-00573,Oliveira Moreira S.A. (ficticia),Sudeste,Tecnologia,132,31865770.0,831209.0
+ACC-00574,da Mata da Rosa Ltda. (ficticia),Nordeste,Saude,52,10310888.0,204300.0
+ACC-00575,Cavalcante - ME (ficticia),Sul,Varejo,40,16216653.0,252316.0
+ACC-00576,Silveira Pires - ME (ficticia),Centro-Oeste,Financeiro,80,28120446.0,448796.0
+ACC-00577,Marques Caldeira S.A. (ficticia),Sudeste,Educacao,5401,1017897002.0,8123107.0
+ACC-00578,da Rosa Duarte - EI (ficticia),Centro-Oeste,Educacao,1761,520830488.0,5991822.0
+ACC-00579,Mendes Dias S.A. (ficticia),Sul,Educacao,172,67477308.0,567648.0
+ACC-00580,Duarte Garcia Ltda. (ficticia),Sudeste,Logistica,12,2796047.0,41814.0
+ACC-00581,Rodrigues Vargas - EI (ficticia),Centro-Oeste,Agro,45,11593012.0,179286.0
+ACC-00582,Siqueira - ME (ficticia),Nordeste,Financeiro,13,5298983.0,105724.0
+ACC-00583,Macedo da Rocha e Filhos (ficticia),Sudeste,Varejo,9,3544134.0,49399.0
+ACC-00584,Vieira - ME (ficticia),Nordeste,Saude,131,34026672.0,653116.0
+ACC-00585,Silva Lima - ME (ficticia),Nordeste,Agro,219,65773792.0,906020.0
+ACC-00586,Vieira Ltda. (ficticia),Nordeste,Saude,615,174577672.0,3656049.0
+ACC-00587,Caldeira S.A. (ficticia),Sudeste,Educacao,297,48151407.0,424215.0
+ACC-00588,Brito Ltda. (ficticia),Sudeste,Industria,47,14352182.0,200828.0
+ACC-00589,Moraes Souza - EI (ficticia),Sudeste,Financeiro,154,49832772.0,899826.0
+ACC-00590,Machado Freitas - ME (ficticia),Sudeste,Tecnologia,49,14944945.0,390530.0
+ACC-00591,Ferreira Alves - ME (ficticia),Sudeste,Educacao,105,31086139.0,346813.0
+ACC-00592,Camargo e Filhos (ficticia),Sudeste,Saude,99,21680726.0,310685.0
+ACC-00593,Ferreira das Neves Ltda. (ficticia),Sudeste,Tecnologia,36,12539984.0,236515.0
+ACC-00594,Moreira Mendes Ltda. (ficticia),Nordeste,Agro,5,1066056.0,19189.0
+ACC-00595,da Rosa S/A (ficticia),Nordeste,Varejo,122,50903195.0,488551.0
+ACC-00596,Almeida Ltda. (ficticia),Sudeste,Logistica,811,267473685.0,2567967.0
+ACC-00597,Rocha S.A. (ficticia),Nordeste,Financeiro,472,204931148.0,4251574.0
+ACC-00598,Moreira Cavalcanti - EI (ficticia),Sudeste,Industria,87,34722489.0,612906.0
+ACC-00599,Farias Novais - ME (ficticia),Sudeste,Financeiro,254,50880394.0,1243594.0
+ACC-00600,Cirino Porto e Filhos (ficticia),Nordeste,Logistica,127,33736098.0,374100.0

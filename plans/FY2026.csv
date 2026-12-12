@@ -1,0 +1,601 @@
+account_id,name,segment,region,industry,potential,territory,rule_id,owner,reason
+ACC-00001,Alves e Filhos (ficticia),MidMarket,Nordeste,Financeiro,464564.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00002,da Cruz (ficticia),MidMarket,Nordeste,Logistica,640123.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00003,Carvalho Sousa S/A (ficticia),MidMarket,Sudeste,Logistica,598493.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00004,Pastor - ME (ficticia),MidMarket,Sudeste,Saude,549924.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00005,Alves S/A (ficticia),SMB,Sul,Educacao,249226.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00006,da Conceição Montenegro - EI (ficticia),Enterprise,Centro-Oeste,Logistica,6390954.0,ENT-NNE-CO,ent-nne-co,CHARLIE,balanced_assignment
+ACC-00007,Novais S.A. (ficticia),MidMarket,Norte,Industria,1923096.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00008,Câmara (ficticia),SMB,Sudeste,Industria,340705.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00009,Pastor (ficticia),MidMarket,Centro-Oeste,Educacao,730506.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00010,Abreu (ficticia),MidMarket,Nordeste,Saude,1235760.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00011,Sampaio Lima Ltda. (ficticia),MidMarket,Sudeste,Educacao,626989.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00012,Cassiano (ficticia),SMB,Sul,Financeiro,65469.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00013,Teixeira Fernandes S/A (ficticia),MidMarket,Sul,Agro,758652.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00014,Garcia S/A (ficticia),SMB,Sudeste,Financeiro,360051.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00015,Ferreira (ficticia),SMB,Nordeste,Varejo,66306.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00016,Aparecida (ficticia),MidMarket,Sul,Logistica,1057183.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00017,Nascimento (ficticia),MidMarket,Centro-Oeste,Financeiro,1657960.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00018,Pires (ficticia),MidMarket,Nordeste,Saude,3577137.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00019,Oliveira (ficticia),MidMarket,Sudeste,Industria,1581781.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00020,Santos Azevedo S/A (ficticia),MidMarket,Sudeste,Varejo,1253407.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00021,Vargas da Rocha S/A (ficticia),MidMarket,Sul,Industria,1220767.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00022,Brito Garcia Ltda. (ficticia),SMB,Sudeste,Saude,304331.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00023,Porto (ficticia),SMB,Sudeste,Industria,469602.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00024,Castro (ficticia),SMB,Nordeste,Agro,12615.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00025,Fogaça (ficticia),MidMarket,Sudeste,Industria,219854.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00026,Rios da Mata e Filhos (ficticia),SMB,Nordeste,Financeiro,229184.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00027,Pereira e Filhos (ficticia),Enterprise,Sudeste,Agro,3595870.0,ENT-SE-S,ent-se-s,BRAVO,balanced_assignment
+ACC-00028,Nascimento Siqueira S.A. (ficticia),SMB,Sudeste,Educacao,16546.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00029,Martins Garcia Ltda. (ficticia),SMB,Nordeste,Educacao,63436.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00030,Rodrigues Duarte S/A (ficticia),MidMarket,Nordeste,Saude,531576.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00031,Andrade Dias - ME (ficticia),SMB,Sul,Tecnologia,154218.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00032,Azevedo (ficticia),MidMarket,Sul,Agro,1485745.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00033,Nunes Silva Ltda. (ficticia),SMB,Sudeste,Agro,20112.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00034,Rezende Monteiro - ME (ficticia),MidMarket,Centro-Oeste,Agro,2808779.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00035,Casa Grande (ficticia),MidMarket,Sudeste,Educacao,263711.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00036,Carvalho (ficticia),MidMarket,Norte,Tecnologia,1709080.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00037,Souza Novais - EI (ficticia),MidMarket,Norte,Industria,1553178.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00038,Souza (ficticia),MidMarket,Nordeste,Educacao,1210015.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00039,Pacheco (ficticia),SMB,Sul,Financeiro,247232.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00040,Fonseca (ficticia),MidMarket,Nordeste,Industria,481619.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00041,Carvalho Moraes - ME (ficticia),SMB,Sul,Financeiro,107943.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00042,Sá S/A (ficticia),MidMarket,Nordeste,Tecnologia,2057187.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00043,Cassiano e Filhos (ficticia),SMB,Nordeste,Financeiro,49706.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00044,Vieira Rodrigues - ME (ficticia),Enterprise,Sul,Agro,5246739.0,ENT-SE-S,ent-se-s,BRAVO,balanced_assignment
+ACC-00045,Gomes - ME (ficticia),MidMarket,Sudeste,Varejo,1290928.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00046,Moura (ficticia),SMB,Nordeste,Logistica,54440.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00047,Novaes (ficticia),MidMarket,Sudeste,Varejo,644316.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00048,Rodrigues e Filhos (ficticia),SMB,Nordeste,Varejo,115541.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00049,Rodrigues - EI (ficticia),MidMarket,Nordeste,Saude,2645343.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00050,Vargas (ficticia),MidMarket,Sudeste,Logistica,454909.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00051,Camargo (ficticia),SMB,Norte,Tecnologia,38236.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00052,Lopes (ficticia),SMB,Sudeste,Industria,39715.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00053,Marques Abreu e Filhos (ficticia),SMB,Sudeste,Financeiro,308869.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00054,Montenegro (ficticia),MidMarket,Sul,Varejo,609709.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00055,Montenegro Caldeira e Filhos (ficticia),MidMarket,Centro-Oeste,Tecnologia,3651140.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00056,Cassiano Freitas S.A. (ficticia),SMB,Norte,Industria,307600.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00057,Peixoto Ltda. (ficticia),SMB,Centro-Oeste,Tecnologia,367477.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00058,Almeida (ficticia),SMB,Nordeste,Financeiro,460953.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00059,Fonseca Ltda. (ficticia),SMB,Centro-Oeste,Saude,176099.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00060,Araújo da Costa - EI (ficticia),SMB,Sudeste,Educacao,166159.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00061,Barros e Filhos (ficticia),SMB,Centro-Oeste,Saude,321313.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00062,Cardoso Ribeiro - ME (ficticia),MidMarket,Nordeste,Industria,588181.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00063,da Luz Moura - EI (ficticia),SMB,Sul,Tecnologia,415299.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00064,Cunha (ficticia),MidMarket,Sudeste,Logistica,493778.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00065,Silva das Neves - ME (ficticia),Enterprise,Nordeste,Tecnologia,13028337.0,ENT-NNE-CO,ent-nne-co,CHARLIE,balanced_assignment
+ACC-00066,Macedo (ficticia),MidMarket,Nordeste,Industria,1189107.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00067,Campos (ficticia),SMB,Sul,Educacao,404738.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00068,Câmara Azevedo Ltda. (ficticia),MidMarket,Sudeste,Agro,1783266.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00069,Pastor - EI (ficticia),SMB,Sudeste,Financeiro,366535.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00070,Pastor Câmara S/A (ficticia),SMB,Centro-Oeste,Financeiro,292052.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00071,Santos e Filhos (ficticia),SMB,Sudeste,Industria,184880.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00072,da Conceição S/A (ficticia),SMB,Sudeste,Logistica,351621.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00073,Farias S/A (ficticia),MidMarket,Sudeste,Educacao,434947.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00074,da Mota Rios - ME (ficticia),MidMarket,Centro-Oeste,Industria,2512972.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00075,Nogueira Cardoso e Filhos (ficticia),SMB,Sul,Logistica,273063.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00076,Jesus (ficticia),Enterprise,Sudeste,Varejo,2795774.0,ENT-SE-S,ent-se-s,BRAVO,balanced_assignment
+ACC-00077,Brito Brito e Filhos (ficticia),SMB,Centro-Oeste,Educacao,90758.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00078,Siqueira (ficticia),SMB,Nordeste,Logistica,65044.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00079,Rocha e Filhos (ficticia),SMB,Sul,Varejo,129527.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00080,Araújo - ME (ficticia),SMB,Centro-Oeste,Industria,24006.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00081,Caldeira (ficticia),Enterprise,Nordeste,Saude,5461873.0,ENT-NNE-CO,ent-nne-co,CHARLIE,balanced_assignment
+ACC-00082,Correia Correia - EI (ficticia),SMB,Sudeste,Logistica,64982.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00083,Cirino (ficticia),MidMarket,Centro-Oeste,Tecnologia,2839518.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00084,Martins (ficticia),MidMarket,Norte,Logistica,599110.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00085,Barbosa Macedo - EI (ficticia),SMB,Sul,Agro,38306.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00086,Aragão e Filhos (ficticia),Enterprise,Sudeste,Logistica,4406684.0,ENT-SE-S,ent-se-s,ALFA,balanced_assignment
+ACC-00087,Borges S.A. (ficticia),Enterprise,Sul,Agro,14550527.0,ENT-SE-S,ent-se-s,BRAVO,balanced_assignment
+ACC-00088,Jesus Mendonça - ME (ficticia),SMB,Sudeste,Tecnologia,316105.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00089,Guerra Araújo S.A. (ficticia),MidMarket,Sul,Educacao,220988.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00090,da Luz (ficticia),SMB,Sudeste,Educacao,15080.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00091,da Paz (ficticia),MidMarket,Sudeste,Industria,342853.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00092,Sampaio (ficticia),MidMarket,Norte,Agro,2760130.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00093,da Rocha Cunha S/A (ficticia),SMB,Sudeste,Educacao,213798.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00094,Souza Ltda. (ficticia),MidMarket,Centro-Oeste,Agro,643087.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00095,Aragão - EI (ficticia),SMB,Sudeste,Saude,127456.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00096,Araújo Moraes S/A (ficticia),MidMarket,Sul,Financeiro,1854928.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00097,Azevedo Peixoto S/A (ficticia),SMB,Sul,Saude,241289.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00098,Guerra Campos - EI (ficticia),MidMarket,Norte,Agro,403691.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00099,Pacheco Peixoto S/A (ficticia),SMB,Sul,Varejo,191514.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00100,Leão e Filhos (ficticia),SMB,Sul,Varejo,35742.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00101,Rios Silva Ltda. (ficticia),SMB,Sudeste,Logistica,97322.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00102,da Luz Gonçalves S.A. (ficticia),MidMarket,Sudeste,Agro,374401.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00103,Marques (ficticia),MidMarket,Nordeste,Tecnologia,889552.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00104,Sá (ficticia),MidMarket,Nordeste,Saude,772681.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00105,Albuquerque - ME (ficticia),MidMarket,Sudeste,Varejo,691244.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00106,Barbosa - EI (ficticia),SMB,Sudeste,Financeiro,570105.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00107,Montenegro da Luz S.A. (ficticia),MidMarket,Sul,Industria,3761464.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00108,Freitas da Paz S.A. (ficticia),SMB,Sudeste,Financeiro,72724.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00109,Nogueira (ficticia),SMB,Sudeste,Agro,374826.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00110,Pimenta (ficticia),MidMarket,Sul,Varejo,1053849.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00111,Rios - EI (ficticia),Enterprise,Sudeste,Financeiro,19789519.0,ENT-ESTRATEGICO,ent-estrategico,INDIA,balanced_assignment
+ACC-00112,Ribeiro (ficticia),MidMarket,Sudeste,Financeiro,461076.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00113,Carvalho Ltda. (ficticia),SMB,Centro-Oeste,Educacao,211701.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00114,Caldeira e Filhos (ficticia),SMB,Sul,Agro,101143.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00115,da Mata da Paz - EI (ficticia),MidMarket,Nordeste,Educacao,341946.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00116,Silva Fernandes S.A. (ficticia),SMB,Sudeste,Educacao,307199.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00117,da Cunha (ficticia),SMB,Sudeste,Saude,173967.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00118,Borges e Filhos (ficticia),MidMarket,Norte,Saude,530833.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00119,da Mota (ficticia),MidMarket,Centro-Oeste,Financeiro,1070168.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00120,Abreu Ltda. (ficticia),MidMarket,Centro-Oeste,Saude,959142.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00121,Porto da Luz S.A. (ficticia),SMB,Centro-Oeste,Financeiro,33957.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00122,Novais (ficticia),SMB,Sudeste,Agro,374607.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00123,Camargo S/A (ficticia),SMB,Nordeste,Industria,520430.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00124,Nogueira Andrade Ltda. (ficticia),MidMarket,Sudeste,Educacao,1973045.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00125,Lopes Cardoso S/A (ficticia),SMB,Norte,Saude,217081.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00126,Fogaça S.A. (ficticia),MidMarket,Sul,Agro,1002906.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00127,Rios Caldeira Ltda. (ficticia),MidMarket,Sul,Logistica,1404688.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00128,Pinto (ficticia),MidMarket,Sul,Educacao,1409500.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00129,da Costa Castro S.A. (ficticia),MidMarket,Sul,Industria,846007.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00130,Alves (ficticia),MidMarket,Sudeste,Tecnologia,1708490.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00131,Sousa Farias - ME (ficticia),SMB,Sudeste,Varejo,53378.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00132,da Mata Castro e Filhos (ficticia),SMB,Sudeste,Logistica,238892.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00133,Marques Ferreira Ltda. (ficticia),MidMarket,Sudeste,Saude,512780.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00134,Câmara Alves e Filhos (ficticia),Enterprise,Sudeste,Agro,26250098.0,ENT-SE-S,ent-se-s,BRAVO,balanced_assignment
+ACC-00135,Guerra Farias Ltda. (ficticia),SMB,Sudeste,Financeiro,453101.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00136,Vargas Ltda. (ficticia),MidMarket,Nordeste,Logistica,1425442.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00137,Ramos (ficticia),SMB,Sul,Financeiro,174610.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00138,Rocha (ficticia),MidMarket,Nordeste,Educacao,452607.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00139,da Luz S.A. (ficticia),Enterprise,Sul,Saude,8462754.0,ENT-SE-S,ent-se-s,ALFA,balanced_assignment
+ACC-00140,Andrade (ficticia),SMB,Nordeste,Educacao,146403.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00141,Peixoto - ME (ficticia),MidMarket,Sul,Saude,1194560.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00142,Gomes - EI (ficticia),MidMarket,Sul,Saude,370619.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00143,da Cunha Aparecida e Filhos (ficticia),Enterprise,Sudeste,Educacao,5559585.0,ENT-SE-S,ent-se-s,BRAVO,balanced_assignment
+ACC-00144,Fonseca Lopes S/A (ficticia),MidMarket,Sul,Logistica,1191123.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00145,Silveira Ltda. (ficticia),MidMarket,Sul,Financeiro,930411.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00146,Rios (ficticia),SMB,Sul,Varejo,104819.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00147,Duarte (ficticia),MidMarket,Centro-Oeste,Agro,1258588.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00148,Correia Leão e Filhos (ficticia),SMB,Sudeste,Tecnologia,168478.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00149,Pimenta Nunes Ltda. (ficticia),MidMarket,Sudeste,Saude,2279942.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00150,da Rosa Ltda. (ficticia),Enterprise,Sudeste,Financeiro,28554839.0,ENT-ESTRATEGICO,ent-estrategico,INDIA,balanced_assignment
+ACC-00151,Lopes Viana - EI (ficticia),Enterprise,Centro-Oeste,Educacao,27887621.0,ENT-NNE-CO,ent-nne-co,CHARLIE,balanced_assignment
+ACC-00152,Moraes Melo e Filhos (ficticia),SMB,Centro-Oeste,Varejo,71776.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00153,Ribeiro Barros Ltda. (ficticia),MidMarket,Sul,Industria,968909.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00154,Borges (ficticia),Enterprise,Sul,Varejo,8126738.0,ENT-SE-S,ent-se-s,BRAVO,balanced_assignment
+ACC-00155,Rocha das Neves S.A. (ficticia),MidMarket,Norte,Tecnologia,829677.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00156,Casa Grande Alves S/A (ficticia),MidMarket,Centro-Oeste,Educacao,312694.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00157,Melo Pimenta S/A (ficticia),SMB,Sudeste,Tecnologia,495936.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00158,Leão (ficticia),SMB,Sul,Varejo,67750.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00159,Silva Sampaio - ME (ficticia),SMB,Sudeste,Varejo,49395.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00160,Guerra (ficticia),MidMarket,Nordeste,Agro,656867.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00161,Casa Grande Rezende e Filhos (ficticia),SMB,Sudeste,Educacao,55968.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00162,Sampaio Moreira - ME (ficticia),MidMarket,Sudeste,Tecnologia,999693.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00163,Marques S.A. (ficticia),MidMarket,Sudeste,Agro,1457338.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00164,Machado (ficticia),SMB,Sudeste,Educacao,107965.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00165,Porto da Mota - EI (ficticia),Enterprise,Sudeste,Varejo,7353067.0,ENT-SE-S,ent-se-s,BRAVO,balanced_assignment
+ACC-00166,da Mota Macedo S/A (ficticia),SMB,Sudeste,Logistica,170351.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00167,da Costa (ficticia),MidMarket,Sudeste,Industria,512667.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00168,Farias (ficticia),SMB,Sudeste,Tecnologia,414510.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00169,Carvalho S.A. (ficticia),MidMarket,Sudeste,Varejo,3203740.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00170,Gomes Sales S.A. (ficticia),SMB,Sudeste,Financeiro,134527.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00171,Azevedo Leão - ME (ficticia),SMB,Sudeste,Tecnologia,23240.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00172,Costela - ME (ficticia),MidMarket,Nordeste,Logistica,722836.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00173,Teixeira - EI (ficticia),MidMarket,Sudeste,Saude,2591169.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00174,Mendes (ficticia),SMB,Sudeste,Agro,78501.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00175,Fogaça Ltda. (ficticia),MidMarket,Sudeste,Tecnologia,509067.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00176,Mendonça Câmara Ltda. (ficticia),MidMarket,Norte,Logistica,746816.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00177,Mendonça (ficticia),MidMarket,Sudeste,Tecnologia,623461.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00178,Gomes Ltda. (ficticia),SMB,Sul,Educacao,48365.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00179,Silveira (ficticia),MidMarket,Sudeste,Logistica,2908459.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00180,Martins Cardoso - EI (ficticia),SMB,Sul,Agro,81231.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00181,Gonçalves - EI (ficticia),MidMarket,Sudeste,Logistica,1087791.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00182,da Luz - ME (ficticia),SMB,Sudeste,Saude,159801.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00183,Teixeira (ficticia),SMB,Sul,Educacao,22985.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00184,Melo S/A (ficticia),SMB,Nordeste,Industria,164594.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00185,Ferreira S.A. (ficticia),MidMarket,Sul,Agro,1015715.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00186,Vasconcelos e Filhos (ficticia),MidMarket,Norte,Educacao,1106492.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00187,Costa Almeida - EI (ficticia),SMB,Nordeste,Varejo,152826.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00188,da Costa Cardoso - ME (ficticia),SMB,Sul,Financeiro,69583.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00189,Nunes S.A. (ficticia),MidMarket,Sul,Agro,967160.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00190,Cavalcante (ficticia),MidMarket,Sul,Agro,533431.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00191,Vasconcelos S.A. (ficticia),MidMarket,Sudeste,Agro,1022661.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00192,das Neves - EI (ficticia),SMB,Centro-Oeste,Logistica,19483.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00193,Gonçalves (ficticia),MidMarket,Sudeste,Tecnologia,3473230.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00194,Barbosa Pastor e Filhos (ficticia),SMB,Sudeste,Logistica,49727.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00195,Caldeira Sampaio Ltda. (ficticia),MidMarket,Sudeste,Educacao,728088.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00196,Vieira - EI (ficticia),MidMarket,Sudeste,Tecnologia,4072161.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00197,Ferreira - EI (ficticia),SMB,Sudeste,Industria,203796.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00198,Albuquerque (ficticia),SMB,Sul,Varejo,40313.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00199,Lopes Ltda. (ficticia),MidMarket,Sudeste,Saude,1023391.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00200,Santos (ficticia),SMB,Sudeste,Logistica,103193.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00201,Lopes Cavalcanti e Filhos (ficticia),MidMarket,Nordeste,Agro,1225464.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00202,Borges da Mota - ME (ficticia),SMB,Centro-Oeste,Agro,40208.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00203,Sá Martins - EI (ficticia),MidMarket,Nordeste,Industria,3494084.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00204,Fernandes (ficticia),Enterprise,Sudeste,Tecnologia,8692389.0,ENT-SE-S,ent-se-s,BRAVO,balanced_assignment
+ACC-00205,Monteiro Ltda. (ficticia),SMB,Sul,Logistica,219590.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00206,Mendonça Cunha Ltda. (ficticia),SMB,Sul,Educacao,150063.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00207,Peixoto (ficticia),Enterprise,Centro-Oeste,Saude,3852409.0,ENT-NNE-CO,ent-nne-co,CHARLIE,balanced_assignment
+ACC-00208,Moreira S.A. (ficticia),MidMarket,Norte,Agro,545663.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00209,da Costa e Filhos (ficticia),SMB,Centro-Oeste,Logistica,10900.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00210,Sales Melo e Filhos (ficticia),SMB,Sul,Agro,37986.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00211,Borges Ltda. (ficticia),MidMarket,Centro-Oeste,Industria,480445.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00212,Guerra Sales S.A. (ficticia),SMB,Nordeste,Saude,318418.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00213,Melo (ficticia),SMB,Sudeste,Varejo,38132.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00214,Lima (ficticia),SMB,Sudeste,Tecnologia,172932.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00215,da Mata (ficticia),SMB,Sudeste,Saude,67882.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00216,Campos Silveira S.A. (ficticia),SMB,Sudeste,Saude,252641.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00217,Correia Cunha e Filhos (ficticia),SMB,Centro-Oeste,Industria,326000.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00218,Brito (ficticia),SMB,Sudeste,Agro,71802.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00219,da Rocha da Conceição Ltda. (ficticia),SMB,Sudeste,Educacao,46870.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00220,da Rosa Albuquerque e Filhos (ficticia),SMB,Nordeste,Logistica,242541.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00221,da Mota Aparecida S/A (ficticia),SMB,Sudeste,Financeiro,113773.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00222,Porto Sá - ME (ficticia),MidMarket,Nordeste,Financeiro,2091368.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00223,Albuquerque - EI (ficticia),SMB,Sudeste,Logistica,78428.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00224,da Cunha - ME (ficticia),MidMarket,Sudeste,Varejo,307860.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00225,Azevedo - ME (ficticia),MidMarket,Sudeste,Varejo,2566647.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00226,Barbosa (ficticia),MidMarket,Norte,Logistica,1325159.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00227,Cassiano S.A. (ficticia),SMB,Sudeste,Agro,474317.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00228,Barros (ficticia),SMB,Norte,Industria,261381.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00229,Campos Novais - ME (ficticia),MidMarket,Centro-Oeste,Tecnologia,752407.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00230,Vasconcelos Moreira - ME (ficticia),MidMarket,Nordeste,Tecnologia,2285110.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00231,das Neves (ficticia),MidMarket,Sul,Financeiro,2788797.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00232,Pimenta e Filhos (ficticia),MidMarket,Sudeste,Tecnologia,3293181.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00233,Teixeira S.A. (ficticia),SMB,Sul,Educacao,229929.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00234,da Luz Ribeiro S/A (ficticia),SMB,Sudeste,Agro,225954.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00235,da Costa Cavalcanti - EI (ficticia),MidMarket,Sul,Educacao,377433.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00236,Castro S/A (ficticia),MidMarket,Sul,Saude,832712.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00237,da Rocha (ficticia),SMB,Sul,Saude,93058.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00238,da Conceição Ltda. (ficticia),MidMarket,Centro-Oeste,Financeiro,7898906.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00239,da Luz Viana e Filhos (ficticia),MidMarket,Nordeste,Financeiro,806082.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00240,Lima Camargo - EI (ficticia),MidMarket,Sudeste,Saude,1024390.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00241,Ramos Cassiano Ltda. (ficticia),MidMarket,Sul,Varejo,1593389.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00242,Barbosa Araújo S.A. (ficticia),SMB,Norte,Logistica,268092.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00243,Martins e Filhos (ficticia),MidMarket,Sul,Financeiro,862444.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00244,Peixoto S/A (ficticia),SMB,Sudeste,Varejo,134476.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00245,Sousa (ficticia),SMB,Sul,Educacao,314786.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00246,Pereira (ficticia),SMB,Sudeste,Tecnologia,106571.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00247,da Conceição e Filhos (ficticia),SMB,Sul,Financeiro,402009.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00248,Teixeira e Filhos (ficticia),MidMarket,Sudeste,Saude,943108.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00249,Moreira (ficticia),MidMarket,Sudeste,Industria,2030653.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00250,Pacheco Lopes e Filhos (ficticia),SMB,Norte,Agro,240582.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00251,Castro Ltda. (ficticia),SMB,Sudeste,Educacao,112310.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00252,Sales (ficticia),MidMarket,Sudeste,Financeiro,474267.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00253,Marques S/A (ficticia),MidMarket,Sudeste,Tecnologia,824235.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00254,Moraes (ficticia),SMB,Nordeste,Varejo,38862.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00255,Ribeiro - EI (ficticia),SMB,Sudeste,Saude,287628.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00256,Correia - EI (ficticia),SMB,Centro-Oeste,Agro,310551.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00257,Costela Ltda. (ficticia),SMB,Sudeste,Logistica,184347.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00258,da Paz Macedo e Filhos (ficticia),SMB,Sudeste,Industria,66146.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00259,Pires - EI (ficticia),MidMarket,Sudeste,Logistica,422495.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00260,Santos Castro Ltda. (ficticia),SMB,Nordeste,Saude,81434.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00261,Novaes - ME (ficticia),MidMarket,Sudeste,Varejo,742396.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00262,Câmara S/A (ficticia),SMB,Sul,Educacao,328454.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00263,Monteiro Silva Ltda. (ficticia),MidMarket,Nordeste,Agro,863967.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00264,Marques Novaes S.A. (ficticia),SMB,Sudeste,Industria,264559.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00265,Correia (ficticia),MidMarket,Sudeste,Financeiro,4316661.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00266,Azevedo da Mota - ME (ficticia),MidMarket,Sul,Educacao,1914834.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00267,Viana (ficticia),SMB,Sudeste,Educacao,82421.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00268,Oliveira Gomes S.A. (ficticia),SMB,Sudeste,Financeiro,109824.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00269,Gomes (ficticia),SMB,Norte,Industria,72816.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00270,Monteiro Andrade S.A. (ficticia),MidMarket,Sudeste,Saude,556570.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00271,Jesus Rezende S.A. (ficticia),SMB,Nordeste,Agro,28114.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00272,Melo Ltda. (ficticia),SMB,Nordeste,Tecnologia,240675.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00273,Rezende (ficticia),MidMarket,Norte,Saude,4827823.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00274,Farias e Filhos (ficticia),MidMarket,Norte,Financeiro,1944709.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00275,Dias (ficticia),MidMarket,Sudeste,Saude,665523.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00276,Pinto S/A (ficticia),SMB,Sudeste,Agro,117144.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00277,Pires Rodrigues Ltda. (ficticia),SMB,Sul,Industria,214540.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00278,Souza Borges - ME (ficticia),MidMarket,Nordeste,Tecnologia,3672361.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00279,Macedo S.A. (ficticia),SMB,Nordeste,Varejo,132545.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00280,Duarte S/A (ficticia),MidMarket,Sudeste,Varejo,1093907.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00281,da Cruz Moura - ME (ficticia),MidMarket,Sudeste,Saude,1169852.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00282,Cavalcante Cavalcanti S/A (ficticia),MidMarket,Sul,Tecnologia,1333957.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00283,Monteiro Pacheco S.A. (ficticia),SMB,Sudeste,Educacao,255098.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00284,Martins Porto Ltda. (ficticia),MidMarket,Sudeste,Industria,780625.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00285,Martins Ltda. (ficticia),MidMarket,Sudeste,Educacao,571775.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00286,Barbosa Macedo Ltda. (ficticia),MidMarket,Sul,Saude,396834.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00287,Costa (ficticia),MidMarket,Sudeste,Agro,1446662.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00288,da Costa - ME (ficticia),SMB,Sudeste,Agro,417427.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00289,Nunes e Filhos (ficticia),SMB,Norte,Logistica,208416.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00290,Pereira Fogaça S.A. (ficticia),SMB,Sul,Logistica,130424.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00291,Pinto da Cunha e Filhos (ficticia),MidMarket,Sudeste,Tecnologia,3790570.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00292,Pires Brito e Filhos (ficticia),MidMarket,Sudeste,Saude,1004034.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00293,das Neves - ME (ficticia),SMB,Sul,Logistica,255326.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00294,Pacheco Ltda. (ficticia),SMB,Sudeste,Tecnologia,211466.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00295,Borges da Rocha Ltda. (ficticia),SMB,Sudeste,Varejo,212573.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00296,Cavalcanti (ficticia),SMB,Sul,Varejo,139458.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00297,Cardoso Viana - EI (ficticia),Enterprise,Sul,Educacao,3153580.0,ENT-SE-S,ent-se-s,ALFA,balanced_assignment
+ACC-00298,Sá Câmara e Filhos (ficticia),MidMarket,Sul,Financeiro,435158.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00299,Marques Ltda. (ficticia),Enterprise,Norte,Logistica,5420057.0,ENT-NNE-CO,ent-nne-co,CHARLIE,balanced_assignment
+ACC-00300,Melo Alves - EI (ficticia),MidMarket,Sudeste,Educacao,573653.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00301,Ramos Azevedo e Filhos (ficticia),SMB,Centro-Oeste,Industria,129737.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00302,Aparecida Andrade Ltda. (ficticia),Enterprise,Centro-Oeste,Saude,41145123.0,ENT-NNE-CO,ent-nne-co,CHARLIE,balanced_assignment
+ACC-00303,da Costa - EI (ficticia),SMB,Sudeste,Educacao,22795.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00304,Gomes Marques Ltda. (ficticia),SMB,Nordeste,Varejo,102987.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00305,Leão Rezende S/A (ficticia),MidMarket,Sul,Agro,948083.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00306,Sales Ltda. (ficticia),MidMarket,Nordeste,Industria,2950255.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00307,Macedo Macedo S.A. (ficticia),SMB,Nordeste,Industria,335078.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00308,Araújo (ficticia),SMB,Sudeste,Educacao,115863.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00309,Campos Marques S/A (ficticia),SMB,Centro-Oeste,Agro,303294.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00310,Ramos Porto - EI (ficticia),SMB,Norte,Industria,357387.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00311,Aragão Ltda. (ficticia),MidMarket,Centro-Oeste,Financeiro,722455.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00312,Azevedo Teixeira - EI (ficticia),MidMarket,Sul,Educacao,1502231.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00313,Pastor Cunha S.A. (ficticia),MidMarket,Sudeste,Saude,928094.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00314,Vasconcelos (ficticia),MidMarket,Sul,Varejo,312900.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00315,Viana Peixoto S/A (ficticia),MidMarket,Sudeste,Saude,323663.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00316,Nogueira da Cunha S.A. (ficticia),MidMarket,Norte,Agro,1233685.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00317,Ribeiro S/A (ficticia),SMB,Centro-Oeste,Financeiro,485370.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00318,Albuquerque Fogaça S.A. (ficticia),MidMarket,Nordeste,Saude,543131.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00319,da Luz Aragão S.A. (ficticia),SMB,Sudeste,Educacao,44659.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00320,Souza S/A (ficticia),SMB,Sul,Industria,158949.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00321,Machado - EI (ficticia),SMB,Norte,Logistica,45129.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00322,Pimenta Aparecida e Filhos (ficticia),SMB,Centro-Oeste,Logistica,119297.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00323,Mendonça e Filhos (ficticia),MidMarket,Sul,Agro,1414381.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00324,Duarte - EI (ficticia),SMB,Sul,Varejo,53783.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00325,Azevedo Cardoso Ltda. (ficticia),SMB,Centro-Oeste,Logistica,258388.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00326,Garcia (ficticia),MidMarket,Sudeste,Educacao,941583.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00327,Rezende e Filhos (ficticia),MidMarket,Sudeste,Educacao,339967.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00328,Lopes Machado S.A. (ficticia),SMB,Centro-Oeste,Logistica,115702.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00329,Dias - ME (ficticia),MidMarket,Sul,Industria,1266930.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00330,Freitas (ficticia),MidMarket,Centro-Oeste,Tecnologia,2405566.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00331,Rodrigues Melo S/A (ficticia),SMB,Sudeste,Logistica,134710.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00332,Barros S/A (ficticia),SMB,Sudeste,Varejo,360553.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00333,Cardoso (ficticia),SMB,Nordeste,Logistica,171552.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00334,Jesus Ltda. (ficticia),MidMarket,Sudeste,Logistica,707382.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00335,da Paz - EI (ficticia),MidMarket,Nordeste,Industria,1518254.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00336,Oliveira - EI (ficticia),SMB,Nordeste,Agro,70447.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00337,Cassiano Ribeiro - ME (ficticia),SMB,Nordeste,Educacao,25455.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00338,Caldeira Ferreira - EI (ficticia),MidMarket,Norte,Tecnologia,491646.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00339,Lima Novais - EI (ficticia),MidMarket,Sudeste,Educacao,1319163.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00340,da Mata Sampaio Ltda. (ficticia),MidMarket,Sul,Financeiro,957222.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00341,Cirino S.A. (ficticia),MidMarket,Sudeste,Agro,2880570.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00342,Sousa Porto S/A (ficticia),SMB,Sudeste,Educacao,16326.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00343,Souza - EI (ficticia),MidMarket,Sudeste,Varejo,823868.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00344,Garcia Leão - ME (ficticia),SMB,Sudeste,Tecnologia,628519.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00345,Aragão S.A. (ficticia),SMB,Nordeste,Industria,319854.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00346,Sá Pinto S/A (ficticia),SMB,Sudeste,Agro,354240.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00347,da Mata - ME (ficticia),MidMarket,Sudeste,Varejo,2627401.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00348,Ferreira - ME (ficticia),MidMarket,Nordeste,Tecnologia,535735.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00349,da Paz e Filhos (ficticia),SMB,Centro-Oeste,Logistica,83957.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00350,Gonçalves Peixoto S/A (ficticia),SMB,Sudeste,Industria,34660.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00351,Vargas Carvalho Ltda. (ficticia),MidMarket,Sudeste,Educacao,629083.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00352,Abreu - ME (ficticia),Enterprise,Sudeste,Educacao,4000321.0,ENT-SE-S,ent-se-s,ALFA,balanced_assignment
+ACC-00353,Garcia Nascimento e Filhos (ficticia),SMB,Sudeste,Agro,370453.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00354,Montenegro Novais e Filhos (ficticia),SMB,Nordeste,Tecnologia,162675.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00355,Lopes S/A (ficticia),SMB,Sudeste,Saude,188928.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00356,Guerra S/A (ficticia),MidMarket,Sudeste,Saude,2778739.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00357,Lopes Pastor - ME (ficticia),MidMarket,Sudeste,Logistica,412040.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00358,Gonçalves Ltda. (ficticia),Enterprise,Sudeste,Tecnologia,16400292.0,ENT-ESTRATEGICO,ent-estrategico,INDIA,balanced_assignment
+ACC-00359,Barbosa Moraes e Filhos (ficticia),SMB,Sul,Tecnologia,322258.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00360,Moura - EI (ficticia),MidMarket,Centro-Oeste,Logistica,1206511.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00361,Vasconcelos Ferreira Ltda. (ficticia),MidMarket,Sudeste,Financeiro,4129504.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00362,da Costa Caldeira S.A. (ficticia),SMB,Sudeste,Tecnologia,238212.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00363,Pereira Cassiano e Filhos (ficticia),SMB,Sudeste,Logistica,301950.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00364,Cavalcanti e Filhos (ficticia),SMB,Centro-Oeste,Financeiro,138153.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00365,Rodrigues (ficticia),SMB,Nordeste,Varejo,59360.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00366,Vieira (ficticia),MidMarket,Sudeste,Logistica,878029.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00367,Fogaça - EI (ficticia),SMB,Nordeste,Varejo,322285.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00368,Freitas Ltda. (ficticia),SMB,Sudeste,Agro,186496.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00369,Ramos S/A (ficticia),MidMarket,Sul,Financeiro,720671.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00370,Duarte Pereira - ME (ficticia),MidMarket,Sul,Logistica,890049.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00371,Araújo Machado S/A (ficticia),SMB,Sul,Tecnologia,565353.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00372,Silva (ficticia),SMB,Sudeste,Educacao,20513.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00373,Montenegro e Filhos (ficticia),MidMarket,Sudeste,Industria,2173739.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00374,Aparecida da Cruz e Filhos (ficticia),MidMarket,Centro-Oeste,Financeiro,734845.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00375,Fonseca Freitas Ltda. (ficticia),SMB,Sudeste,Industria,67689.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00376,Vieira e Filhos (ficticia),MidMarket,Nordeste,Logistica,533883.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00377,Farias Barros - EI (ficticia),MidMarket,Sul,Financeiro,1992118.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00378,Ferreira das Neves e Filhos (ficticia),SMB,Sudeste,Tecnologia,783713.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00379,Ramos e Filhos (ficticia),SMB,Sudeste,Logistica,165916.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00380,Cunha Fernandes - ME (ficticia),SMB,Nordeste,Educacao,19983.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00381,Câmara Carvalho S.A. (ficticia),MidMarket,Sul,Varejo,1378903.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00382,da Rocha S/A (ficticia),SMB,Centro-Oeste,Saude,83786.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00383,Ribeiro Ltda. (ficticia),SMB,Sudeste,Saude,214017.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00384,Peixoto Garcia S.A. (ficticia),MidMarket,Norte,Tecnologia,2176031.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00385,Cirino Sales - EI (ficticia),SMB,Sudeste,Agro,84563.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00386,Silveira Macedo S/A (ficticia),MidMarket,Nordeste,Saude,2760876.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00387,Macedo Pimenta Ltda. (ficticia),MidMarket,Nordeste,Educacao,1139370.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00388,da Conceição (ficticia),MidMarket,Sudeste,Saude,599975.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00389,das Neves Viana - ME (ficticia),SMB,Nordeste,Industria,134608.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00390,Freitas Rocha - EI (ficticia),Enterprise,Nordeste,Tecnologia,16607485.0,ENT-ESTRATEGICO,ent-estrategico,INDIA,balanced_assignment
+ACC-00391,Pereira Carvalho Ltda. (ficticia),MidMarket,Nordeste,Logistica,665752.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00392,Ramos - ME (ficticia),SMB,Sudeste,Financeiro,90437.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00393,Silva - EI (ficticia),MidMarket,Centro-Oeste,Industria,703590.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00394,da Paz S/A (ficticia),SMB,Nordeste,Agro,618953.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00395,da Mata Machado - EI (ficticia),SMB,Sul,Educacao,31086.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00396,Lopes Borges S.A. (ficticia),SMB,Sudeste,Agro,162647.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00397,Leão S/A (ficticia),SMB,Sul,Varejo,115387.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00398,Dias S/A (ficticia),SMB,Sudeste,Logistica,64894.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00399,Carvalho Andrade Ltda. (ficticia),MidMarket,Sudeste,Tecnologia,461314.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00400,Teixeira Santos - ME (ficticia),MidMarket,Sudeste,Logistica,2349870.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00401,Novaes Siqueira - EI (ficticia),MidMarket,Sul,Logistica,596580.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00402,Monteiro - EI (ficticia),SMB,Norte,Agro,93570.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00403,Silva Casa Grande Ltda. (ficticia),MidMarket,Sudeste,Varejo,545003.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00404,Moura Ltda. (ficticia),MidMarket,Nordeste,Financeiro,4436740.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00405,Porto - ME (ficticia),MidMarket,Sul,Tecnologia,1417780.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00406,Fogaça S/A (ficticia),SMB,Sudeste,Varejo,321353.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00407,Vargas - EI (ficticia),SMB,Sudeste,Tecnologia,170009.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00408,Vasconcelos Rodrigues - ME (ficticia),MidMarket,Sul,Agro,988783.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00409,Carvalho Azevedo e Filhos (ficticia),Enterprise,Nordeste,Logistica,4649032.0,ENT-NNE-CO,ent-nne-co,CHARLIE,balanced_assignment
+ACC-00410,Vieira S.A. (ficticia),SMB,Sudeste,Educacao,11420.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00411,Dias Ltda. (ficticia),SMB,Norte,Varejo,128126.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00412,Sá e Filhos (ficticia),SMB,Sudeste,Educacao,8509.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00413,da Paz Fogaça S/A (ficticia),SMB,Sudeste,Industria,38884.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00414,Freitas - ME (ficticia),MidMarket,Sul,Industria,468447.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00415,Nogueira da Rocha Ltda. (ficticia),MidMarket,Norte,Varejo,743155.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00416,Barros Ltda. (ficticia),Enterprise,Sul,Tecnologia,9088084.0,ENT-ESTRATEGICO,ent-estrategico,INDIA,balanced_assignment
+ACC-00417,Barbosa e Filhos (ficticia),SMB,Sul,Varejo,155317.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00418,Alves Casa Grande - EI (ficticia),MidMarket,Sudeste,Tecnologia,1577057.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00419,Azevedo da Costa e Filhos (ficticia),SMB,Sul,Varejo,150220.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00420,Nunes (ficticia),SMB,Sudeste,Logistica,186279.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00421,Pereira S.A. (ficticia),SMB,Sudeste,Industria,120500.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00422,Oliveira S.A. (ficticia),SMB,Sudeste,Educacao,62077.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00423,Monteiro Moreira - ME (ficticia),SMB,Nordeste,Financeiro,337401.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00424,da Luz Ltda. (ficticia),SMB,Sul,Varejo,40619.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00425,Carvalho S/A (ficticia),SMB,Sul,Financeiro,242882.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00426,Novaes - EI (ficticia),SMB,Nordeste,Industria,204623.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00427,da Rosa (ficticia),MidMarket,Sudeste,Industria,1515640.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00428,Silva Santos e Filhos (ficticia),MidMarket,Nordeste,Financeiro,2454516.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00429,Vieira Fonseca - EI (ficticia),SMB,Sul,Saude,41680.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00430,Campos Costa S.A. (ficticia),SMB,Sudeste,Agro,105320.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00431,Vieira Monteiro S/A (ficticia),SMB,Nordeste,Financeiro,248348.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00432,Pimenta Borges S/A (ficticia),MidMarket,Sudeste,Agro,665044.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00433,Cardoso Ltda. (ficticia),SMB,Sudeste,Industria,231505.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00434,Machado - ME (ficticia),SMB,Sudeste,Educacao,41958.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00435,Vargas Cardoso - ME (ficticia),MidMarket,Centro-Oeste,Financeiro,413308.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00436,Campos - EI (ficticia),MidMarket,Nordeste,Industria,972463.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00437,da Rosa Cavalcante S.A. (ficticia),SMB,Sul,Varejo,23786.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00438,Ferreira Moreira Ltda. (ficticia),MidMarket,Sudeste,Saude,2622561.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00439,da Cunha S.A. (ficticia),Enterprise,Sul,Industria,9008554.0,ENT-SE-S,ent-se-s,ALFA,balanced_assignment
+ACC-00440,Pastor Pacheco S.A. (ficticia),MidMarket,Nordeste,Varejo,197839.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00441,Ribeiro Pinto e Filhos (ficticia),MidMarket,Centro-Oeste,Industria,502575.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00442,Ramos - EI (ficticia),MidMarket,Sul,Tecnologia,1905540.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00443,Vargas Oliveira - ME (ficticia),SMB,Sul,Financeiro,411233.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00444,Monteiro e Filhos (ficticia),SMB,Nordeste,Agro,430672.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00445,Rodrigues Guerra Ltda. (ficticia),MidMarket,Sudeste,Saude,918677.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00446,Castro - ME (ficticia),MidMarket,Centro-Oeste,Varejo,899332.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00447,Costela (ficticia),MidMarket,Nordeste,Tecnologia,2170154.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00448,Dias Silva Ltda. (ficticia),Enterprise,Nordeste,Agro,4866382.0,ENT-NNE-CO,ent-nne-co,CHARLIE,balanced_assignment
+ACC-00449,Teixeira Freitas - EI (ficticia),SMB,Sudeste,Varejo,33808.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00450,Dias S.A. (ficticia),SMB,Sudeste,Logistica,103191.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00451,Casa Grande Brito S/A (ficticia),MidMarket,Nordeste,Industria,1850700.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00452,Duarte Oliveira e Filhos (ficticia),SMB,Nordeste,Tecnologia,160663.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00453,Monteiro Moraes - ME (ficticia),MidMarket,Sul,Tecnologia,2218369.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00454,Pacheco Fogaça S/A (ficticia),MidMarket,Sudeste,Saude,943052.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00455,da Paz - ME (ficticia),SMB,Centro-Oeste,Financeiro,313746.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00456,Caldeira - ME (ficticia),SMB,Sudeste,Agro,157550.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00457,da Luz Siqueira Ltda. (ficticia),SMB,Norte,Agro,58114.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00458,Fonseca Novaes Ltda. (ficticia),SMB,Sudeste,Tecnologia,288381.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00459,Cardoso S/A (ficticia),MidMarket,Sul,Logistica,388576.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00460,Costa Pereira - EI (ficticia),SMB,Sul,Agro,296121.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00461,Aparecida S/A (ficticia),SMB,Centro-Oeste,Tecnologia,22690.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00462,Silva Farias - ME (ficticia),MidMarket,Sudeste,Logistica,1670244.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00463,Duarte Pimenta Ltda. (ficticia),MidMarket,Sul,Financeiro,477798.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00464,Gonçalves Pimenta e Filhos (ficticia),MidMarket,Sudeste,Saude,256647.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00465,Leão - EI (ficticia),MidMarket,Sudeste,Logistica,446243.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00466,Silveira Aragão - EI (ficticia),MidMarket,Sudeste,Financeiro,1397246.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00467,Andrade Oliveira e Filhos (ficticia),SMB,Sudeste,Educacao,53430.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00468,Correia S/A (ficticia),MidMarket,Nordeste,Tecnologia,1576884.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00469,Jesus Montenegro - EI (ficticia),Enterprise,Sul,Tecnologia,10206343.0,ENT-SE-S,ent-se-s,ALFA,balanced_assignment
+ACC-00470,Santos S.A. (ficticia),MidMarket,Sudeste,Agro,1321477.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00471,Novais Duarte e Filhos (ficticia),SMB,Sul,Logistica,105919.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00472,Marques Nascimento Ltda. (ficticia),SMB,Norte,Financeiro,77832.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00473,da Mota Novais Ltda. (ficticia),SMB,Sudeste,Agro,400085.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00474,da Rosa Vargas Ltda. (ficticia),SMB,Centro-Oeste,Agro,254287.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00475,Sales Santos - ME (ficticia),MidMarket,Sul,Agro,479991.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00476,Oliveira e Filhos (ficticia),MidMarket,Sudeste,Saude,1287101.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00477,da Rocha Aparecida Ltda. (ficticia),MidMarket,Sul,Varejo,815871.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00478,Nascimento da Mata - EI (ficticia),SMB,Sul,Industria,62885.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00479,da Cruz Aragão e Filhos (ficticia),MidMarket,Sudeste,Varejo,372183.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00480,Porto da Conceição S/A (ficticia),MidMarket,Sul,Educacao,1855825.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00481,Abreu Novaes S.A. (ficticia),SMB,Centro-Oeste,Industria,205487.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00482,Sá da Paz Ltda. (ficticia),Enterprise,Sudeste,Varejo,5408951.0,ENT-SE-S,ent-se-s,ALFA,balanced_assignment
+ACC-00483,Vargas S/A (ficticia),MidMarket,Sudeste,Financeiro,2835205.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00484,Nascimento Sousa e Filhos (ficticia),SMB,Norte,Logistica,182666.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00485,Cavalcanti - ME (ficticia),MidMarket,Nordeste,Financeiro,493160.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00486,Andrade Gonçalves - ME (ficticia),MidMarket,Sudeste,Financeiro,1094619.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00487,Souza da Rocha S/A (ficticia),MidMarket,Sudeste,Educacao,1410963.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00488,da Rosa - EI (ficticia),SMB,Sul,Varejo,333947.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00489,Farias Ltda. (ficticia),SMB,Sudeste,Agro,165286.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00490,Camargo Farias S.A. (ficticia),MidMarket,Sudeste,Tecnologia,2082676.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00491,Albuquerque Sousa Ltda. (ficticia),MidMarket,Nordeste,Educacao,1528533.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00492,Cavalcanti Pimenta e Filhos (ficticia),MidMarket,Sudeste,Educacao,1243662.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00493,Abreu da Luz - ME (ficticia),MidMarket,Nordeste,Tecnologia,1011752.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00494,Machado Sá Ltda. (ficticia),MidMarket,Sul,Logistica,438928.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00495,da Luz e Filhos (ficticia),SMB,Sul,Agro,67842.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00496,Araújo Rios S/A (ficticia),SMB,Norte,Saude,86032.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00497,Guerra Rodrigues - EI (ficticia),SMB,Sudeste,Saude,18438.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00498,Porto Ltda. (ficticia),MidMarket,Sudeste,Logistica,555309.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00499,Câmara Carvalho - ME (ficticia),MidMarket,Sudeste,Varejo,684007.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00500,Marques Souza - EI (ficticia),MidMarket,Nordeste,Educacao,525458.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00501,Teixeira da Cruz e Filhos (ficticia),SMB,Centro-Oeste,Varejo,195980.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00502,Moura - ME (ficticia),MidMarket,Sul,Saude,538513.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00503,Araújo - EI (ficticia),MidMarket,Sul,Industria,1441627.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00504,Oliveira Nascimento S.A. (ficticia),SMB,Sudeste,Tecnologia,35497.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00505,Duarte Moreira - ME (ficticia),MidMarket,Norte,Varejo,1009069.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00506,Rodrigues S.A. (ficticia),SMB,Sudeste,Tecnologia,94045.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00507,Novais - ME (ficticia),MidMarket,Nordeste,Financeiro,1924818.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00508,Souza S.A. (ficticia),MidMarket,Nordeste,Logistica,1621675.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00509,Aparecida - ME (ficticia),SMB,Sul,Industria,221499.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00510,Nogueira S/A (ficticia),SMB,Sudeste,Saude,121098.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00511,Vargas Carvalho e Filhos (ficticia),MidMarket,Nordeste,Varejo,664784.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00512,Rezende Ferreira S/A (ficticia),MidMarket,Nordeste,Tecnologia,1289074.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00513,Nascimento Gonçalves - EI (ficticia),Enterprise,Centro-Oeste,Agro,10029782.0,ENT-NNE-CO,ent-nne-co,CHARLIE,balanced_assignment
+ACC-00514,Siqueira Câmara S/A (ficticia),SMB,Sudeste,Varejo,166917.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00515,da Rosa - ME (ficticia),SMB,Nordeste,Varejo,161746.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00516,Marques Ferreira S.A. (ficticia),SMB,Nordeste,Financeiro,47940.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00517,Andrade e Filhos (ficticia),SMB,Sudeste,Agro,113509.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00518,da Costa S.A. (ficticia),MidMarket,Sudeste,Saude,1724581.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00519,Brito - EI (ficticia),SMB,Sudeste,Agro,168335.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00520,da Cruz e Filhos (ficticia),SMB,Sudeste,Varejo,28693.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00521,Guerra - ME (ficticia),MidMarket,Sudeste,Industria,3843391.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00522,Nogueira Cunha S/A (ficticia),MidMarket,Sudeste,Tecnologia,691774.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00523,Montenegro da Rocha S.A. (ficticia),MidMarket,Sudeste,Saude,2544733.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00524,Jesus da Rosa Ltda. (ficticia),SMB,Centro-Oeste,Industria,48809.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00525,Novais - EI (ficticia),MidMarket,Sudeste,Industria,326266.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00526,Pires Rocha - ME (ficticia),SMB,Sudeste,Educacao,27668.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00527,Aragão (ficticia),SMB,Sudeste,Varejo,115896.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00528,da Rosa Garcia S.A. (ficticia),Enterprise,Sudeste,Industria,9446114.0,ENT-SE-S,ent-se-s,BRAVO,balanced_assignment
+ACC-00529,da Rosa Santos S.A. (ficticia),MidMarket,Sudeste,Agro,1824428.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00530,Gomes da Cruz Ltda. (ficticia),SMB,Sul,Varejo,19365.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00531,Farias Ramos S/A (ficticia),SMB,Nordeste,Tecnologia,91686.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00532,Nascimento e Filhos (ficticia),MidMarket,Nordeste,Tecnologia,2367594.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00533,Aragão da Mata - ME (ficticia),MidMarket,Nordeste,Industria,1516809.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00534,Barbosa S.A. (ficticia),MidMarket,Sudeste,Agro,1092731.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00535,Mendes Costela Ltda. (ficticia),MidMarket,Sudeste,Logistica,1929057.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00536,Correia Sousa S/A (ficticia),MidMarket,Nordeste,Saude,1931018.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00537,Gonçalves da Costa - EI (ficticia),MidMarket,Sudeste,Logistica,3233127.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00538,Silveira - ME (ficticia),SMB,Sudeste,Educacao,130072.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00539,Sousa Casa Grande S/A (ficticia),SMB,Sudeste,Financeiro,342007.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00540,Costa Farias S.A. (ficticia),MidMarket,Sudeste,Industria,978981.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00541,Monteiro Novaes e Filhos (ficticia),SMB,Sudeste,Saude,142070.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00542,Siqueira Vieira Ltda. (ficticia),SMB,Sul,Agro,126200.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00543,Carvalho Silveira - EI (ficticia),Enterprise,Sudeste,Financeiro,29253897.0,ENT-ESTRATEGICO,ent-estrategico,INDIA,balanced_assignment
+ACC-00544,Moura S/A (ficticia),SMB,Nordeste,Varejo,101752.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00545,Rios S/A (ficticia),SMB,Norte,Financeiro,137231.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00546,Jesus S.A. (ficticia),SMB,Nordeste,Educacao,106117.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00547,Azevedo Santos S.A. (ficticia),MidMarket,Sudeste,Industria,1906680.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00548,Cunha - EI (ficticia),MidMarket,Sul,Logistica,743954.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00549,Pinto e Filhos (ficticia),SMB,Nordeste,Varejo,196850.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00550,Nascimento - EI (ficticia),MidMarket,Sudeste,Industria,3249729.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00551,Moura e Filhos (ficticia),MidMarket,Sul,Industria,1932856.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00552,da Costa Correia - EI (ficticia),SMB,Sudeste,Saude,44687.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00553,Sampaio Câmara Ltda. (ficticia),SMB,Sudeste,Financeiro,66026.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00554,Borges - ME (ficticia),SMB,Sul,Saude,67874.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00555,Sampaio S.A. (ficticia),MidMarket,Sudeste,Financeiro,3048253.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00556,Monteiro - ME (ficticia),MidMarket,Sudeste,Industria,2074288.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00557,Cunha Sales - EI (ficticia),SMB,Nordeste,Logistica,31761.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00558,Cavalcanti Ltda. (ficticia),SMB,Sudeste,Industria,334252.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00559,Costela - EI (ficticia),MidMarket,Centro-Oeste,Varejo,336282.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00560,Sá Silva - ME (ficticia),Enterprise,Sudeste,Industria,38791232.0,ENT-SE-S,ent-se-s,ALFA,balanced_assignment
+ACC-00561,da Rosa S.A. (ficticia),SMB,Sudeste,Financeiro,192656.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00562,Nunes Gomes e Filhos (ficticia),MidMarket,Sul,Agro,211557.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00563,Vieira Sales e Filhos (ficticia),MidMarket,Sudeste,Saude,1404213.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00564,Lopes S.A. (ficticia),MidMarket,Sudeste,Industria,683660.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00565,Fernandes - EI (ficticia),MidMarket,Sul,Logistica,714414.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00566,Fogaça Novaes - ME (ficticia),SMB,Nordeste,Educacao,28707.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00567,Garcia Silva e Filhos (ficticia),SMB,Sudeste,Industria,320489.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00568,Sousa Gomes Ltda. (ficticia),SMB,Sudeste,Logistica,366010.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00569,Borges Cirino - ME (ficticia),MidMarket,Nordeste,Varejo,1727850.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00570,Peixoto - EI (ficticia),SMB,Sul,Agro,168138.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00571,da Rocha - ME (ficticia),SMB,Sul,Logistica,156599.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00572,Silveira - EI (ficticia),MidMarket,Norte,Educacao,882822.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00573,Oliveira Moreira S.A. (ficticia),MidMarket,Sudeste,Tecnologia,831209.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00574,da Mata da Rosa Ltda. (ficticia),SMB,Nordeste,Saude,204300.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00575,Cavalcante - ME (ficticia),SMB,Sul,Varejo,252316.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00576,Silveira Pires - ME (ficticia),SMB,Centro-Oeste,Financeiro,448796.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00577,Marques Caldeira S.A. (ficticia),Enterprise,Sudeste,Educacao,8123107.0,ENT-SE-S,ent-se-s,ALFA,balanced_assignment
+ACC-00578,da Rosa Duarte - EI (ficticia),Enterprise,Centro-Oeste,Educacao,5991822.0,ENT-NNE-CO,ent-nne-co,CHARLIE,balanced_assignment
+ACC-00579,Mendes Dias S.A. (ficticia),MidMarket,Sul,Educacao,567648.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00580,Duarte Garcia Ltda. (ficticia),SMB,Sudeste,Logistica,41814.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00581,Rodrigues Vargas - EI (ficticia),SMB,Centro-Oeste,Agro,179286.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00582,Siqueira - ME (ficticia),SMB,Nordeste,Financeiro,105724.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00583,Macedo da Rocha e Filhos (ficticia),SMB,Sudeste,Varejo,49399.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00584,Vieira - ME (ficticia),MidMarket,Nordeste,Saude,653116.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00585,Silva Lima - ME (ficticia),MidMarket,Nordeste,Agro,906020.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00586,Vieira Ltda. (ficticia),MidMarket,Nordeste,Saude,3656049.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00587,Caldeira S.A. (ficticia),MidMarket,Sudeste,Educacao,424215.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00588,Brito Ltda. (ficticia),SMB,Sudeste,Industria,200828.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00589,Moraes Souza - EI (ficticia),MidMarket,Sudeste,Financeiro,899826.0,MM-SE,mm-se,ECHO,balanced_assignment
+ACC-00590,Machado Freitas - ME (ficticia),SMB,Sudeste,Tecnologia,390530.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00591,Ferreira Alves - ME (ficticia),MidMarket,Sudeste,Educacao,346813.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00592,Camargo e Filhos (ficticia),SMB,Sudeste,Saude,310685.0,SMB-NACIONAL,smb,HOTEL,balanced_assignment
+ACC-00593,Ferreira das Neves Ltda. (ficticia),SMB,Sudeste,Tecnologia,236515.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00594,Moreira Mendes Ltda. (ficticia),SMB,Nordeste,Agro,19189.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00595,da Rosa S/A (ficticia),MidMarket,Nordeste,Varejo,488551.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00596,Almeida Ltda. (ficticia),MidMarket,Sudeste,Logistica,2567967.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00597,Rocha S.A. (ficticia),MidMarket,Nordeste,Financeiro,4251574.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment
+ACC-00598,Moreira Cavalcanti - EI (ficticia),SMB,Sudeste,Industria,612906.0,SMB-NACIONAL,smb,GOLF,balanced_assignment
+ACC-00599,Farias Novais - ME (ficticia),MidMarket,Sudeste,Financeiro,1243594.0,MM-SE,mm-se,DELTA,balanced_assignment
+ACC-00600,Cirino Porto e Filhos (ficticia),MidMarket,Nordeste,Logistica,374100.0,MM-OUTRAS,mm-outras,FOXTROT,balanced_assignment

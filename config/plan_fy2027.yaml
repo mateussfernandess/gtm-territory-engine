@@ -1,0 +1,86 @@
+# Plano de territórios FY2027 — regras 100% fictícias, apenas para demonstração.
+# Mudanças em relação ao FY2026:
+#   - BRAVO saiu; JULIET assume a vaga em ENT-SE-S
+#   - Novo território MM-SUL (KILO), separado de MM-OUTRAS
+#   - ENT-ESTRATEGICO passa a incluir Saude e o corte cai para 1500 funcionários
+#   - SMB ganha um terceiro vendedor (LIMA)
+plan: FY2027
+fiscal_year: 2027
+
+balance:
+  metric: potential
+  tolerance: 0.15
+  sticky: true
+
+reps:
+  - {id: ALFA,    name: "Vendedor Alfa"}
+  - {id: CHARLIE, name: "Vendedor Charlie"}
+  - {id: DELTA,   name: "Vendedor Delta"}
+  - {id: ECHO,    name: "Vendedor Echo"}
+  - {id: FOXTROT, name: "Vendedor Foxtrot"}
+  - {id: GOLF,    name: "Vendedor Golf"}
+  - {id: HOTEL,   name: "Vendedor Hotel"}
+  - {id: INDIA,   name: "Vendedor India"}
+  - {id: JULIET,  name: "Vendedor Juliet"}
+  - {id: KILO,    name: "Vendedor Kilo"}
+  - {id: LIMA,    name: "Vendedor Lima", capacity: 0.5}
+
+territories:
+  - {id: ENT-ESTRATEGICO, name: "Enterprise Estratégico (verticais-chave)", reps: [INDIA]}
+  - {id: ENT-SE-S,        name: "Enterprise Sudeste + Sul",                 reps: [ALFA, JULIET]}
+  - {id: ENT-NNE-CO,      name: "Enterprise Norte/Nordeste/Centro-Oeste",   reps: [CHARLIE]}
+  - {id: MM-SE,           name: "MidMarket Sudeste",                        reps: [DELTA, ECHO]}
+  - {id: MM-SUL,          name: "MidMarket Sul",                            reps: [KILO]}
+  - {id: MM-OUTRAS,       name: "MidMarket demais regiões",                 reps: [FOXTROT]}
+  - {id: SMB-NACIONAL,    name: "SMB Nacional",                             reps: [GOLF, HOTEL, LIMA]}
+
+rules:
+  - id: ent-estrategico
+    priority: 10
+    territory: ENT-ESTRATEGICO
+    description: "Grandes contas de Tecnologia, Financeiro e Saude, qualquer região"
+    when:
+      industry: [Tecnologia, Financeiro, Saude]
+      employees: {min: 1500}
+
+  - id: ent-se-s
+    priority: 20
+    territory: ENT-SE-S
+    when:
+      segment: Enterprise
+      region: [Sudeste, Sul]
+
+  - id: ent-nne-co
+    priority: 30
+    territory: ENT-NNE-CO
+    when:
+      segment: Enterprise
+      region: [Norte, Nordeste, Centro-Oeste]
+
+  - id: mm-se
+    priority: 40
+    territory: MM-SE
+    when:
+      segment: MidMarket
+      region: Sudeste
+
+  - id: mm-sul
+    priority: 45
+    territory: MM-SUL
+    when:
+      segment: MidMarket
+      region: Sul
+
+  - id: mm-outras
+    priority: 50
+    territory: MM-OUTRAS
+    when:
+      segment: MidMarket
+
+  - id: smb
+    priority: 90
+    territory: SMB-NACIONAL
+    when:
+      segment: SMB
+
+fallback: SMB-NACIONAL
