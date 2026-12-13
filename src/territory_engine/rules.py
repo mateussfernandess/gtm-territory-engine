@@ -22,6 +22,8 @@ def load_plan(path: str | Path) -> PlanConfig:
 
 
 def parse_plan(raw: dict[str, Any]) -> PlanConfig:
+    if not isinstance(raw, dict):  # YAML vazio ou que não é um mapeamento
+        raise PlanValidationError(f"O plano deve ser um mapeamento YAML, recebido {type(raw).__name__}")
     try:
         reps = {
             r["id"]: Rep(rep_id=r["id"], name=r.get("name", r["id"]), capacity=float(r.get("capacity", 1.0)))

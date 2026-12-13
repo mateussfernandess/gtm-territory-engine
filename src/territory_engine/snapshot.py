@@ -82,12 +82,25 @@ def save_snapshot(snapshot: PlanSnapshot, path: str | Path) -> Path:
 
 
 def load_snapshot(path: str | Path) -> PlanSnapshot:
-    return PlanSnapshot.from_dict(json.loads(Path(path).read_text(encoding="utf-8")))
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    try:
+        return PlanSnapshot.from_dict(data)
+    except (KeyError, TypeError) as exc:
+        raise ValueError(f"{path}: snapshot inválido ({type(exc).__name__}: {exc})") from exc
 
 
 def load_accounts(path: str | Path) -> list[Account]:
+    accounts: list[Account] = []
     with open(path, encoding="utf-8", newline="") as fh:
-        return [Account.from_dict(row) for row in csv.DictReader(fh)]
+        # linha 1 é o cabeçalho; a numeração bate com a do editor/planilha
+        for line, row in enumerate(csv.DictReader(fh), start=2):
+            try:
+                accounts.append(Account.from_dict(row))
+            except KeyError as exc:
+                raise ValueError(f"{path}: coluna obrigatória ausente: {exc}") from exc
+            except (TypeError, ValueError) as exc:
+                raise ValueError(f"{path}, linha {line}: valor inválido ({exc})") from exc
+    return accounts
 
 
 def export_assignments_csv(snapshot: PlanSnapshot, path: str | Path) -> Path:

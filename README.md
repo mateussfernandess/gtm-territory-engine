@@ -107,6 +107,8 @@ pytest
 
 Também funciona via `python -m territory_engine <comando>`. Use `gte summary plans/FY2027.json` para ver a carga por vendedor de um snapshot.
 
+Erros de entrada (arquivo inexistente, YAML ou JSON malformado, plano inválido, CSV de contas com coluna faltando ou valor não numérico) saem com **código 2** e uma linha `erro: ...` no stderr, indicando o arquivo e, no CSV, a linha.
+
 ### Exemplo de saída (trecho do relatório)
 
 | Motivo | Descrição | Contas | Potencial |
