@@ -105,10 +105,17 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
-    if hasattr(sys.stdout, "reconfigure"):
-        sys.stdout.reconfigure(encoding="utf-8")
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     args = build_parser().parse_args(argv)
-    return args.func(args)
+    try:
+        return args.func(args)
+    except (OSError, ValueError, yaml.YAMLError) as exc:
+        # Arquivo inexistente, YAML/JSON malformado, plano inválido, CSV com coluna faltando:
+        # erro de uso, com mensagem curta e código 2 (sem traceback).
+        print(f"erro: {exc}", file=sys.stderr)
+        return 2
 
 
 if __name__ == "__main__":

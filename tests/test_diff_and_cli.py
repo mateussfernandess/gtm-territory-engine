@@ -95,3 +95,64 @@ def test_cli_end_to_end(tmp_path, capsys):
     assert main(["diff", str(p26), str(p27), "--out", str(report), "--csv", str(tmp_path / "diff.csv")]) == 0
     text = report.read_text(encoding="utf-8")
     assert "FY2026 -> FY2027" in text and "rep_departed" in text
+
+
+def _assign(tmp_path, rules, accounts):
+    return main(["assign", "--rules", str(rules), "--accounts", str(accounts), "--out", str(tmp_path / "out.json")])
+
+
+def _err(capsys):
+    err = capsys.readouterr().err
+    assert err.startswith("erro:") and "Traceback" not in err
+    return err
+
+
+def test_cli_missing_rules_file_returns_2(tmp_path, capsys):
+    from conftest import ROOT
+
+    assert _assign(tmp_path, tmp_path / "nao_existe.yaml", ROOT / "data/accounts_fy2026.csv") == 2
+    assert "nao_existe.yaml" in _err(capsys)
+    assert not (tmp_path / "out.json").exists()
+
+
+def test_cli_empty_or_malformed_yaml_returns_2(tmp_path, capsys):
+    from conftest import ROOT
+
+    empty = tmp_path / "vazio.yaml"
+    empty.write_text("", encoding="utf-8")
+    assert _assign(tmp_path, empty, ROOT / "data/accounts_fy2026.csv") == 2
+    assert "mapeamento" in _err(capsys)
+
+    broken = tmp_path / "quebrado.yaml"
+    broken.write_text("plan: [sem fechar\n", encoding="utf-8")
+    assert _assign(tmp_path, broken, ROOT / "data/accounts_fy2026.csv") == 2
+    _err(capsys)
+
+
+def test_cli_accounts_csv_with_bad_value_or_missing_column_returns_2(tmp_path, capsys):
+    from conftest import ROOT
+
+    rules = ROOT / "config/plan_fy2026.yaml"
+    header = "account_id,name,region,industry,employees,annual_revenue,potential\n"
+    bad = tmp_path / "ruim.csv"
+    bad.write_text(header + "A1,Conta A (ficticia),Sudeste,Varejo,10,1000,50\nA2,Conta B (ficticia),Sul,Varejo,muitos,1000,50\n",
+                   encoding="utf-8")
+    assert _assign(tmp_path, rules, bad) == 2
+    assert "linha 3" in _err(capsys)
+
+    missing = tmp_path / "sem_coluna.csv"
+    missing.write_text("account_id,name\nA1,Conta A (ficticia)\n", encoding="utf-8")
+    assert _assign(tmp_path, rules, missing) == 2
+    assert "coluna obrigatória ausente" in _err(capsys)
+
+
+def test_cli_diff_with_invalid_snapshot_returns_2(tmp_path, capsys):
+    bad = tmp_path / "ruim.json"
+    bad.write_text('{"plan_id": "X"}', encoding="utf-8")
+    assert main(["diff", str(bad), str(bad)]) == 2
+    assert "snapshot inválido" in _err(capsys)
+
+    not_json = tmp_path / "nao_json.json"
+    not_json.write_text("isto não é json", encoding="utf-8")
+    assert main(["summary", str(not_json)]) == 2
+    _err(capsys)
