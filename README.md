@@ -11,7 +11,7 @@ Todo planejamento de vendas (Go-To-Market) passa pela mesma pergunta todo ano: *
 ## ✨ Funcionalidades
 
 - 📜 **Regras declarativas em YAML**: condições por região, segmento (porte), setor, funcionários, receita e potencial; com **prioridade** (primeira regra que bate vence) e **fallback**.
-- ✅ **Validação do plano**: territórios/vendedores inexistentes, regras duplicadas e campos desconhecidos são barrados antes de rodar.
+- ✅ **Validação do plano**: territórios/vendedores inexistentes, IDs duplicados (regras, vendedores, territórios), `capacity` ≤ 0, `tolerance` negativa e campos desconhecidos são barrados antes de rodar.
 - ⚖️ **Balanceamento de carga** dentro de cada território, por potencial ou por número de contas, respeitando a **capacidade** de cada vendedor (ex.: 0.5 para quem está em ramp-up).
 - 🧲 **Continuidade de relacionamento (sticky)**: ao rodar um plano novo informando o anterior, o motor mantém o dono atual enquanto a carga dele estiver dentro da tolerância.
 - 🗂️ **Snapshots versionados** em JSON, com hash da configuração usada, e exportação em CSV.

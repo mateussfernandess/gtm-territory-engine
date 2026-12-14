@@ -59,6 +59,33 @@ def test_validation_catches_bad_ranges(raw_plan, cond, trecho):
     assert trecho in str(exc.value)
 
 
+def test_validation_catches_duplicate_ids(raw_plan):
+    bad = copy.deepcopy(raw_plan)
+    bad["reps"].append(copy.deepcopy(bad["reps"][0]))
+    bad["territories"].append(copy.deepcopy(bad["territories"][0]))
+    with pytest.raises(PlanValidationError) as exc:
+        parse_plan(bad)
+    msg = str(exc.value)
+    assert f"vendedor duplicado '{raw_plan['reps'][0]['id']}'" in msg
+    assert f"território duplicado '{raw_plan['territories'][0]['id']}'" in msg
+
+
+@pytest.mark.parametrize("capacity", [0, -1])
+def test_validation_catches_non_positive_capacity(raw_plan, capacity):
+    bad = copy.deepcopy(raw_plan)
+    bad["reps"][0]["capacity"] = capacity
+    with pytest.raises(PlanValidationError, match="capacity deve ser maior que zero"):
+        parse_plan(bad)
+
+
+@pytest.mark.parametrize("tolerance", [-0.1, "10%"])
+def test_validation_catches_bad_tolerance(raw_plan, tolerance):
+    bad = copy.deepcopy(raw_plan)
+    bad["balance"] = {"tolerance": tolerance}
+    with pytest.raises(PlanValidationError, match="balance.tolerance"):
+        parse_plan(bad)
+
+
 def test_valid_ranges_are_accepted(raw_plan):
     ok = copy.deepcopy(raw_plan)
     ok["rules"][0]["when"] = {"employees": {"min": 100, "max": 500}, "annual_revenue": {"max": 1e6}}
