@@ -58,8 +58,23 @@ def parse_plan(raw: dict[str, Any]) -> PlanConfig:
         )
     except KeyError as exc:
         raise PlanValidationError(f"Campo obrigatório ausente no plano: {exc}") from exc
+    duplicates = _duplicate_id_errors(raw)
+    if duplicates:
+        raise PlanValidationError("; ".join(duplicates))
     validate_plan(plan)
     return plan
+
+
+def _duplicate_id_errors(raw: dict[str, Any]) -> list[str]:
+    """IDs repetidos em reps/territories: o dict guardaria só o último, em silêncio."""
+    errors = []
+    for section, label in (("reps", "vendedor"), ("territories", "território")):
+        seen: set[str] = set()
+        for item in raw[section]:
+            if item["id"] in seen:
+                errors.append(f"{label} duplicado '{item['id']}'")
+            seen.add(item["id"])
+    return errors
 
 
 def validate_plan(plan: PlanConfig) -> None:
@@ -84,8 +99,14 @@ def validate_plan(plan: PlanConfig) -> None:
             errors.append(f"regra '{rule.rule_id}' usa campos não suportados: {sorted(unknown)}")
         for field_name, cond in rule.when.items():
             errors.extend(_range_errors(rule.rule_id, field_name, cond))
+    for rep in plan.reps.values():
+        if not rep.capacity > 0:  # 0 dava ZeroDivisionError no balanceamento
+            errors.append(f"vendedor '{rep.rep_id}': capacity deve ser maior que zero (recebeu {rep.capacity:g})")
     if plan.balance.metric not in {"potential", "accounts"}:
         errors.append(f"balance.metric inválido: '{plan.balance.metric}'")
+    tol = plan.balance.tolerance
+    if isinstance(tol, bool) or not isinstance(tol, (int, float)) or not tol >= 0:
+        errors.append(f"balance.tolerance deve ser um número maior ou igual a zero (recebeu {tol!r})")
     if errors:
         raise PlanValidationError("; ".join(errors))
 
