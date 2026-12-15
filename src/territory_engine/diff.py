@@ -82,6 +82,11 @@ def _fmt(value: Any) -> str:
     return f"{value:,.0f}" if isinstance(value, (int, float)) else str(value)
 
 
+def _md(value: Any) -> str:
+    """Texto seguro para célula de tabela Markdown: `|` escapado e quebras de linha viram espaço."""
+    return " ".join(str(value).split()).replace("|", "\\|")
+
+
 def _profile_delta(old: dict[str, Any], new: dict[str, Any]) -> list[str]:
     return [f"{f}: {_fmt(old[f])} -> {_fmt(new[f])}" for f in PROFILE_FIELDS if old.get(f) != new.get(f)]
 
@@ -166,7 +171,7 @@ def render_markdown(diff: PlanDiff, top: int = 20) -> str:
 
     lines += ["", "## Impacto por vendedor", "", "| Vendedor | Ganhou | Perdeu | Potencial líquido |", "|---|---:|---:|---:|"]
     for rep, v in diff.rep_impact().items():
-        lines.append(f"| {rep} | {v['gained']} | {v['lost']} | {v['net_potential']:+,.0f} |")
+        lines.append(f"| {_md(rep)} | {v['gained']} | {v['lost']} | {v['net_potential']:+,.0f} |")
 
     lines += [
         "",
@@ -177,8 +182,8 @@ def render_markdown(diff: PlanDiff, top: int = 20) -> str:
     ]
     for c in sorted(diff.moved, key=lambda c: -c.potential)[:top]:
         lines.append(
-            f"| {c.account_id} | {c.name} | {c.old_owner} ({c.old_territory}) | {c.new_owner} ({c.new_territory}) "
-            f"| `{c.reason}` | {c.detail} | {c.potential:,.0f} |"
+            f"| {_md(c.account_id)} | {_md(c.name)} | {_md(c.old_owner)} ({_md(c.old_territory)}) "
+            f"| {_md(c.new_owner)} ({_md(c.new_territory)}) | `{c.reason}` | {_md(c.detail)} | {c.potential:,.0f} |"
         )
     return "\n".join(lines) + "\n"
 
