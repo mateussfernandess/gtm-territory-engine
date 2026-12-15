@@ -73,6 +73,18 @@ def test_diff_rebalanced(raw_plan):
     assert "Impacto por vendedor" in md
 
 
+def test_markdown_escapes_pipe_and_newline():
+    # Nome com "|" ou quebra de linha (comum em CRM) quebrava as colunas da tabela.
+    change = D.AccountChange("A1", "Acme | Filial\nSul", D.REBALANCED, "carga | detalhe",
+                             "R|1", "R2", "T1", "T1", 1000.0)
+    d = D.PlanDiff("P1", "P2", 1, 1, 0, [change])
+    md = D.render_markdown(d)
+    row = next(line for line in md.splitlines() if line.startswith("| A1 "))
+    assert "Acme \\| Filial Sul" in row and "carga \\| detalhe" in row
+    assert row.replace("\\|", "").count("|") == 8  # 7 colunas -> 8 separadores
+    assert "| R\\|1 |" in md  # tabela de impacto por vendedor
+
+
 def test_synthetic_is_deterministic_and_evolves():
     a, b = generate_base(50, seed=1), generate_base(50, seed=1)
     assert a == b
