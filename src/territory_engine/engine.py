@@ -1,7 +1,7 @@
 """Motor de atribuição: regra -> território -> vendedor (com balanceamento de carga)."""
 from __future__ import annotations
 
-from collections import defaultdict
+from collections import Counter, defaultdict
 from typing import Iterable, Mapping
 
 from .models import Account, Assignment, PlanConfig
@@ -86,11 +86,26 @@ def assign(
     previous_owners: Mapping[str, str] | None = None,
 ) -> list[Assignment]:
     """Executa o plano completo e devolve as atribuições ordenadas por conta."""
+    accounts = list(accounts)
+    _check_unique_ids(accounts)
     buckets = route_to_territories(plan, accounts)
     assignments: list[Assignment] = []
     for territory_id in sorted(buckets):
         assignments.extend(balance_territory(plan, territory_id, buckets[territory_id], previous_owners))
     return sorted(assignments, key=lambda a: a.account_id)
+
+
+def _check_unique_ids(accounts: list[Account]) -> None:
+    """Barra `account_id` repetido na base.
+
+    Sem isso, a conta repetida ganhava duas atribuições (às vezes com donos diferentes),
+    contava em dobro na carga dos vendedores e o snapshot/diff guardava só uma delas em silêncio.
+    """
+    counts = Counter(a.account_id for a in accounts)
+    dups = sorted(acc_id for acc_id, n in counts.items() if n > 1)
+    if dups:
+        shown = ", ".join(dups[:10]) + (f" (e mais {len(dups) - 10})" if len(dups) > 10 else "")
+        raise ValueError(f"account_id duplicado na base de contas: {shown}")
 
 
 def rep_loads(assignments: Iterable[Assignment]) -> dict[str, dict[str, float]]:

@@ -1,3 +1,4 @@
+import pytest
 from conftest import make_account
 from territory_engine.engine import BALANCED, FALLBACK_RULE_ID, KEPT_OWNER, assign, rep_loads
 from territory_engine.rules import parse_plan
@@ -55,3 +56,22 @@ def test_deterministic(raw_plan):
     plan = parse_plan(raw_plan)
     accounts = [make_account(f"S{i}", employees=10, potential=float(i * 7 % 13)) for i in range(30)]
     assert [a.to_dict() for a in assign(plan, accounts)] == [a.to_dict() for a in assign(plan, list(reversed(accounts)))]
+
+
+def test_duplicate_account_id_is_rejected(raw_plan):
+    plan = parse_plan(raw_plan)
+    accounts = [
+        make_account("S1", employees=10),
+        make_account("E1", employees=2000),
+        make_account("S1", employees=5000),  # mesmo id, perfil diferente: cairia em outro território
+        make_account("S2", employees=10),
+        make_account("S2", employees=10),
+    ]
+    with pytest.raises(ValueError, match=r"account_id duplicado.*: S1, S2$"):
+        assign(plan, accounts)
+
+
+def test_duplicate_check_accepts_generator(raw_plan):
+    plan = parse_plan(raw_plan)
+    accounts = (make_account(f"S{i}", employees=10) for i in range(5))
+    assert len(assign(plan, accounts)) == 5

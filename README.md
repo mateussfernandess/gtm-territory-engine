@@ -15,6 +15,7 @@ Todo planejamento de vendas (Go-To-Market) passa pela mesma pergunta todo ano: *
 - ⚖️ **Balanceamento de carga** dentro de cada território, por potencial ou por número de contas, respeitando a **capacidade** de cada vendedor (ex.: 0.5 para quem está em ramp-up).
 - 🧲 **Continuidade de relacionamento (sticky)**: ao rodar um plano novo informando o anterior, o motor mantém o dono atual enquanto a carga dele estiver dentro da tolerância.
 - 🗂️ **Snapshots versionados** em JSON, com hash da configuração usada, e exportação em CSV.
+- 🪪 **Base de contas sem `account_id` repetido**: se a base tiver ids duplicados, a atribuição para com erro listando os ids, em vez de contar a conta duas vezes na carga.
 - 🔍 **Diff entre versões** com classificação do motivo de cada movimentação:
 
 | Motivo | Quando acontece |
