@@ -131,7 +131,7 @@ fiscal_year: 2027
 balance:
   metric: potential   # potential | accounts
   tolerance: 0.15     # folga antes de tirar conta do dono atual
-  sticky: true
+  sticky: true        # true | false (sem aspas); outras chaves em balance são recusadas
 
 reps:
   - {id: ALFA, name: "Vendedor Alfa"}

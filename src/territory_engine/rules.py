@@ -46,7 +46,7 @@ def parse_plan(raw: dict[str, Any]) -> PlanConfig:
                 key=lambda rule: (rule.priority, rule.rule_id),
             )
         )
-        balance = BalanceConfig(**(raw.get("balance") or {}))
+        balance = _parse_balance(raw.get("balance"))
         plan = PlanConfig(
             plan_id=str(raw["plan"]),
             fiscal_year=int(raw["fiscal_year"]),
@@ -139,3 +139,27 @@ def match_rule(plan: PlanConfig, account: Account) -> Rule | None:
         if rule_matches(rule, account):
             return rule
     return None
+
+
+BALANCE_KEYS = frozenset(BalanceConfig.__dataclass_fields__)
+
+
+def _parse_balance(raw_balance: Any) -> BalanceConfig:
+    """Seção `balance`: só chaves conhecidas e `sticky` booleano.
+
+    Sem isso, um erro de digitação como ``tolernce: 0.3`` estourava ``TypeError`` com
+    traceback, e ``sticky: "false"`` (entre aspas) virava texto não vazio, ou seja, ligado.
+    """
+    if raw_balance is None:
+        return BalanceConfig()
+    if not isinstance(raw_balance, dict):
+        raise PlanValidationError(f"balance deve ser um mapeamento, recebido {type(raw_balance).__name__}")
+    errors = []
+    unknown = set(raw_balance) - BALANCE_KEYS
+    if unknown:
+        errors.append(f"balance aceita só {sorted(BALANCE_KEYS)}, recebeu {sorted(map(str, unknown))}")
+    if "sticky" in raw_balance and not isinstance(raw_balance["sticky"], bool):
+        errors.append(f"balance.sticky deve ser true ou false (recebeu {raw_balance['sticky']!r})")
+    if errors:
+        raise PlanValidationError("; ".join(errors))
+    return BalanceConfig(**raw_balance)
