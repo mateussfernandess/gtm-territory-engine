@@ -97,7 +97,8 @@ gte assign --rules config/plan_fy2026.yaml --accounts data/accounts_fy2026.csv \
 gte assign --rules config/plan_fy2027.yaml --accounts data/accounts_fy2027.csv \
            --previous plans/FY2026.json --out plans/FY2027.json --csv plans/FY2027.csv
 
-# 7. Gerar o relatório de diff
+# 7. Gerar o relatório de diff (--top N: linhas da tabela de maiores movimentações, padrão 20;
+#    --top e --n aceitam só inteiros >= 1, outro valor sai com código 2)
 gte diff plans/FY2026.json plans/FY2027.json \
          --out reports/diff_FY2026_FY2027.md --csv reports/diff_FY2026_FY2027.csv
 

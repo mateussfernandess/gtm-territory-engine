@@ -70,13 +70,28 @@ def _print_loads(assignments) -> None:
         print(f"{rep:<10} {int(v['accounts']):>7} {v['potential']:>14,.0f}")
 
 
+def _positive_int(text: str) -> int:
+    """Tipo do argparse para --n e --top.
+
+    Sem isto, `--n 0` derrubava o `generate-data` com traceback (max() de base vazia em
+    `evolve`) e `--top -3` cortava silenciosamente as 3 últimas linhas da tabela do diff.
+    """
+    try:
+        value = int(text)
+    except ValueError:
+        raise argparse.ArgumentTypeError(f"'{text}' não é um número inteiro") from None
+    if value < 1:
+        raise argparse.ArgumentTypeError(f"deve ser um inteiro positivo (recebeu {value})")
+    return value
+
+
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="gte", description="GTM Territory Engine")
     p.add_argument("--version", action="version", version=f"%(prog)s {__version__}")
     sub = p.add_subparsers(dest="command", required=True)
 
     g = sub.add_parser("generate-data", help="gera bases sintéticas para o ano N e N+1")
-    g.add_argument("--n", type=int, default=600)
+    g.add_argument("--n", type=_positive_int, default=600, help="nº de contas do ano N (>= 1)")
     g.add_argument("--seed", type=int, default=42)
     g.add_argument("--year", type=int, default=2026)
     g.add_argument("--out", default="data")
@@ -99,7 +114,7 @@ def build_parser() -> argparse.ArgumentParser:
     d.add_argument("new")
     d.add_argument("--out", help="salva relatório Markdown")
     d.add_argument("--csv", help="exporta mudanças em CSV")
-    d.add_argument("--top", type=int, default=20)
+    d.add_argument("--top", type=_positive_int, default=20, help="linhas da tabela de maiores movimentações (>= 1)")
     d.set_defaults(func=cmd_diff)
     return p
 
